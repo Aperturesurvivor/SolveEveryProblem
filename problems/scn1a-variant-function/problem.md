@@ -45,7 +45,8 @@ The tasks measure what happens to the channel in a lab assay. They do not measur
 - `ref_aa`, `position`, `alt_aa`: the verifier rejects any row whose `ref_aa` does not match P35498 at `position`.
 - `functional_class`: one of `no_current`, `partial_loss`, `mixed`, `gain`, `wt_like`, as defined in `labels.md`.
 - `assay`: method and cell type, e.g. manual patch clamp in HEK293.
-- `peak_current_pct_wt`: when the source reports it.
+- `peak_current_pct_wt`: when the source reports it, as `labels.md` says.
+- `author_overall`: the authors' own overall call, as `labels.md` says.
 - `source`: a PMID or DOI of a peer-reviewed paper. Preprints and conference abstracts are excluded.
 - `source_locator`: the table, figure or page.
 - `notes`.
