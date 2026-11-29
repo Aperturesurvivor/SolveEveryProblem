@@ -15,7 +15,13 @@ def write(name, text):
 
 def run(script, args, want, check=None):
     global fails
-    r = subprocess.run([sys.executable, "-I", str(HERE / script), *args], capture_output=True, text=True)
+    try:
+        r = subprocess.run([sys.executable, "-I", str(HERE / script), *args], capture_output=True, text=True,
+                           timeout=60)
+    except subprocess.TimeoutExpired:
+        fails += 1
+        print("FAIL", script, args[0].split("/")[-1], "timed out")
+        return
     out = json.loads(r.stdout) if r.stdout.strip() else {}
     ok = r.returncode == want and (check is None or check(out))
     if not ok:
@@ -103,6 +109,37 @@ run("c7_independent.py", [write("c7sq.json", json.dumps({"factors": [{"k": 1, "s
     lambda o: o["K"] == 2 and o["M"] == "9")
 run("c7_independent.py", [write("c7bad.json", json.dumps({"factors": [{"k": 1, "set": [[0], [1]]}]}))], 1)
 run("c7_independent.py", [write("c7k2bad.json", json.dumps({"factors": [{"k": 2, "set": [[0, 0], [1, 6]]}]}))], 1)
+
+# Hostile inputs from the adversarial review: each must be rejected as malformed (exit 2), fast.
+run("ramsey.py", [write("k3.txt", matrix(3, lambda i, j: True)), "-1", "-1"], 2)
+run("ramsey.py", [write("k3b.txt", matrix(3, lambda i, j: True)), "1_0", "3"], 2)
+run("snake.py", [write("q3b.txt", "000\n001\n"), "31"], 2)
+run("kissing.py", [write("exp.txt", "1e99999999 0"), "2"], 2)
+run("kissing.py", [write("uscore.txt", "1_0 0"), "2"], 2)
+run("thomson.py", [write("texp.txt", "1e99999999 0 0\n0 0 1\n")], 2)
+run("thomson.py", [write("tinf.txt", "Infinity 0 0\n0 0 1\n")], 2)
+run("thomson.py", [write("tscale.txt", "1e5 0 0\n-1e-5 0 0\n")], 0, lambda o: o["energy"].startswith("0.5000000000"))
+run("thomson.py", [write("tzero.txt", "0 0 0\n0 0 1\n")], 1)
+run("c7_independent.py", [write("c7empty.json", json.dumps({"factors": []}))], 2)
+run("c7_independent.py", [write("c7emptyset.json", json.dumps({"factors": [{"k": 1, "set": []}]}))], 2)
+run("c7_independent.py", [write("c7float.json", '{"factors": [{"k": 1, "set": [[0.0], [2], [4]]}]}')], 2)
+run("c7_independent.py", [write("c7bool.json", '{"factors": [{"k": 1, "set": [[true], [3]]}]}')], 2)
+run("c7_independent.py", [write("c7kstr.json", '{"factors": [{"k": "1", "set": [[0]]}]}')], 2)
+run("c7_independent.py", [write("c7big.json", json.dumps({"factors": [{"k": 20, "set": [[0] * 20]}]}))], 0)
+g2 = write("dupedge.txt", "3 3\n1 2 1\n1 2 1\n2 3 1\n")
+run("maxcut.py", [g2, write("cut2.txt", "011")], 2)
+run("maxcut.py", [write("uscore2.txt", "3 2\n1 2 1\n2 3 1_0\n"), write("cut3.txt", "010")], 2)
+run("maxcut.py", [g, write("cut4.txt", "011"), "2"], 0, lambda o: o["claimed_value"] == 2)
+run("maxcut.py", [g, write("cut5.txt", "011"), "3"], 1)
+run("matmul.py", [write("mmstr.json", json.dumps(dict(dec, terms=[{"a": [["1", 0], [0, 0]], "b": t["b"], "c": t["c"]}
+                                                                    for t in dec["terms"]])))], 2)
+run("matmul.py", [write("mmbool.json", json.dumps(dict(dec, m=True)))], 2)
+run("matmul.py", [write("mmbig.json", json.dumps(dict(dec, m=17)))], 2)
+half = [{"a": [[2 * x for x in r] for r in t["a"]], "b": t["b"], "c": [[f"{x}/2" for x in r] for r in t["c"]]}
+        for t in dec["terms"]]
+run("matmul.py", [write("mmhalf.json", json.dumps(dict(dec, ring="Q", terms=half)))], 0)
+run("matmul.py", [write("mmf2.json", json.dumps(dict(dec, ring="F2")))], 0)
+run("matmul.py", [write("mmhalfz.json", json.dumps(dict(dec, terms=half)))], 2)
 
 print("failures:", fails)
 sys.exit(1 if fails else 0)
