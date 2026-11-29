@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Dogan, Lysikov, Sakabe, Walter, Tensor value and the 9/4 bound for matrix multiplication (arXiv 2611.09716)"
+source: curated
+citation: "Dogan, Lysikov, Sakabe, Walter, Tensor value and the 9/4 bound for matrix multiplication (arXiv 2611.09716)"
 source_url: https://arxiv.org/pdf/2611.09716
+source_urls: "https://arxiv.org/pdf/2611.09716"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

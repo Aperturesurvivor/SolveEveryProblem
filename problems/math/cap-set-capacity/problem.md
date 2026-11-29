@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Optimization Constants in Mathematics #4a; Romera-Paredes et al. 2023 (FunSearch); Zhai et al. 2025 (X-evolve)"
+source: curated
+citation: "Optimization Constants in Mathematics #4a; Romera-Paredes et al. 2023 (FunSearch); Zhai et al. 2025 (X-evolve)"
 source_url: https://teorth.github.io/optimizationproblems/constants/4a.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/4a.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

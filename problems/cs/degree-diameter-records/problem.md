@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Wikipedia, Table of the largest known graphs of a given diameter and maximal degree"
+source: curated
+citation: "Wikipedia, Table of the largest known graphs of a given diameter and maximal degree"
 source_url: https://en.wikipedia.org/wiki/Table_of_the_largest_known_graphs_of_a_given_diameter_and_maximal_degree
+source_urls: "https://en.wikipedia.org/wiki/Table_of_the_largest_known_graphs_of_a_given_diameter_and_maximal_degree"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

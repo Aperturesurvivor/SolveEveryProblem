@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Erdős Problems #742; Fan 1987 (n <= 24 and n = 26); Füredi 1992 (large n)"
+source: curated
+citation: "Erdős Problems #742; Fan 1987 (n <= 24 and n = 26); Füredi 1992 (large n)"
 source_url: https://www.erdosproblems.com/742
+source_urls: "https://www.erdosproblems.com/742"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

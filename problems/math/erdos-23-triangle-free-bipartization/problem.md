@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Erdős Problems #23 (T. Bloom); Balogh-Clemen-Lidický 2021 (1.064n^2); formal-conjectures erdos_23"
+source: curated
+citation: "Erdős Problems #23 (T. Bloom); Balogh-Clemen-Lidický 2021 (1.064n^2); formal-conjectures erdos_23"
 source_url: https://www.erdosproblems.com/23
+source_urls: "https://www.erdosproblems.com/23"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

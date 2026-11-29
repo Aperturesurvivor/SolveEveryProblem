@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: low
-source: "Squares in squares table (Friedman, now maintained by D. Ellsworth); formal-conjectures least_eleven_square_packing_in_square"
+source: curated
+citation: "Squares in squares table (Friedman, now maintained by D. Ellsworth); formal-conjectures least_eleven_square_packing_in_square"
 source_url: https://kingbird.myphotos.cc/packing/squares_in_squares.html
+source_urls: "https://kingbird.myphotos.cc/packing/squares_in_squares.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

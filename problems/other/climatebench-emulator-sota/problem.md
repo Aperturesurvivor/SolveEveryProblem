@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Watson-Parris et al., ClimateBench v1.0 (GitHub repo with baseline leaderboard); Lütjens et al., The impact of internal variability on benchmarking deep learning climate emulators, arXiv:2408.05288v2 (31 Mar 2025)"
-source_url: https://github.com/duncanwp/ClimateBench ; https://arxiv.org/pdf/2408.05288
+source: curated
+citation: "Watson-Parris et al., ClimateBench v1.0 (GitHub repo with baseline leaderboard); Lütjens et al., The impact of internal variability on benchmarking deep learning climate emulators, arXiv:2408.05288v2 (31 Mar 2025)"
+source_url: https://github.com/duncanwp/ClimateBench
+source_urls: "https://github.com/duncanwp/ClimateBench ; https://arxiv.org/pdf/2408.05288"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Barbosa et al., Computational prediction of human deep intronic variation, GigaScience 12 (25 Oct 2023), CC BY 4.0: benchmarks 9 tools on a curated set of 161 disease-causing deep intronic variants; Pangolin weighted F1 falls by 0.303 between the splice-site bin and the 11-40 bp bin; no tool exceeds auPRC 0.85 for partial intron retention"
+source: curated
+citation: "Barbosa et al., Computational prediction of human deep intronic variation, GigaScience 12 (25 Oct 2023), CC BY 4.0: benchmarks 9 tools on a curated set of 161 disease-causing deep intronic variants; Pangolin weighted F1 falls by 0.303 between the splice-site bin and the 11-40 bp bin; no tool exceeds auPRC 0.85 for partial intron retention"
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10599398
+source_urls: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10599398"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

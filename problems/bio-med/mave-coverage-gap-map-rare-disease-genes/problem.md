@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "MaveDB bulk release v4 (Zenodo, 6 Feb 2026, CC0, 1.8 GB dump of all published MaveDB data); KCNH2 trafficking MAVE of 18,796 variants with 443 overlapping automated patch-clamp measurements (medRxiv 2024.02.01.24301443)"
+source: curated
+citation: "MaveDB bulk release v4 (Zenodo, 6 Feb 2026, CC0, 1.8 GB dump of all published MaveDB data); KCNH2 trafficking MAVE of 18,796 variants with 443 overlapping automated patch-clamp measurements (medRxiv 2024.02.01.24301443)"
 source_url: https://zenodo.org/records/18511521
+source_urls: "https://zenodo.org/records/18511521"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

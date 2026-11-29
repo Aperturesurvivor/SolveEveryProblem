@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "W. Cook, World TSP page (University of Waterloo)"
+source: curated
+citation: "W. Cook, World TSP page (University of Waterloo)"
 source_url: https://www.math.uwaterloo.ca/tsp/world/
+source_urls: "https://www.math.uwaterloo.ca/tsp/world/"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

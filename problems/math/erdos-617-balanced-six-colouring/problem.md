@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Erdős Problems #617 (Erdős-Gyárfás 1999); Xia-Szeider, arXiv:2610.24484 (2026, settles r=5)"
-source_url: https://www.erdosproblems.com/617 ; https://arxiv.org/pdf/2610.24484
+source: curated
+citation: "Erdős Problems #617 (Erdős-Gyárfás 1999); Xia-Szeider, arXiv:2610.24484 (2026, settles r=5)"
+source_url: https://www.erdosproblems.com/617
+source_urls: "https://www.erdosproblems.com/617 ; https://arxiv.org/pdf/2610.24484"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

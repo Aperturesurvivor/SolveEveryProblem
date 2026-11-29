@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "A corpus of GA4GH phenopackets: case-level phenotyping for genomic diagnostics and discovery, HGG Advances (Jan 2025): v0.1.19 holds 6,668 phenopackets over 475 Mendelian and chromosomal diseases and 423 genes, curated from published case reports; Phenopacket Store releases"
+source: curated
+citation: "A corpus of GA4GH phenopackets: case-level phenotyping for genomic diagnostics and discovery, HGG Advances (Jan 2025): v0.1.19 holds 6,668 phenopackets over 475 Mendelian and chromosomal diseases and 423 genes, curated from published case reports; Phenopacket Store releases"
 source_url: https://monarch-initiative.github.io/phenopacket-store
+source_urls: "https://monarch-initiative.github.io/phenopacket-store"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

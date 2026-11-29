@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "ProteinGym v1.3 repository: indel benchmark (74 DMS assays; clinical indel benchmark 1,555 proteins)"
+source: curated
+citation: "ProteinGym v1.3 repository: indel benchmark (74 DMS assays; clinical indel benchmark 1,555 proteins)"
 source_url: https://github.com/OATML-Markslab/ProteinGym
+source_urls: "https://github.com/OATML-Markslab/ProteinGym"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

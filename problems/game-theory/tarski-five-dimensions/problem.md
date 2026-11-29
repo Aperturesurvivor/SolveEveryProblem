@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Chen, Li, Yannakakis, 'The Mystery Deepens: On the Query Complexity of Tarski Fixed Points', arXiv 2604.00268 (2026)"
+source: curated
+citation: "Chen, Li, Yannakakis, 'The Mystery Deepens: On the Query Complexity of Tarski Fixed Points', arXiv 2604.00268 (2026)"
 source_url: https://arxiv.org/pdf/2604.00268
+source_urls: "https://arxiv.org/pdf/2604.00268"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

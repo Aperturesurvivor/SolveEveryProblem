@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Wikipedia: Hadwiger-Nelson problem; Optimization Constants #27a; de Grey 2018"
-source_url: https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem ; https://teorth.github.io/optimizationproblems
+source: curated
+citation: "Wikipedia: Hadwiger-Nelson problem; Optimization Constants #27a; de Grey 2018"
+source_url: https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem
+source_urls: "https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem ; https://teorth.github.io/optimizationproblems"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

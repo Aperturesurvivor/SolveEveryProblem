@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Clay Mathematics Institute, Millennium Prize Problems: P vs NP"
+source: curated
+citation: "Clay Mathematics Institute, Millennium Prize Problems: P vs NP"
 source_url: https://www.claymath.org/millennium/p-vs-np/
+source_urls: "https://www.claymath.org/millennium/p-vs-np/"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

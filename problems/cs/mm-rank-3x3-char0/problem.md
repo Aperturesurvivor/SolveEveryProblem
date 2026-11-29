@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "T. S. Tomar, The Rank of 3x3 Matrix Multiplication over F2 is 23 (arXiv 2610.11823)"
+source: curated
+citation: "T. S. Tomar, The Rank of 3x3 Matrix Multiplication over F2 is 23 (arXiv 2610.11823)"
 source_url: https://arxiv.org/pdf/2610.11823
+source_urls: "https://arxiv.org/pdf/2610.11823"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

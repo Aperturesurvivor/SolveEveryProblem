@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Wikipedia, 'm,n,k-game' (compiles known results: (m,n,5) draw for m,n <= 8; (15,15,5) win by Allis)"
+source: curated
+citation: "Wikipedia, 'm,n,k-game' (compiles known results: (m,n,5) draw for m,n <= 8; (15,15,5) win by Allis)"
 source_url: https://en.wikipedia.org/wiki/M,n,k-game
+source_urls: "https://en.wikipedia.org/wiki/M,n,k-game"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

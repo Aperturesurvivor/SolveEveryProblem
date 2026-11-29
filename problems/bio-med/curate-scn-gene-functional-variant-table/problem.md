@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Brunklaus et al., Gene variant effects across sodium channelopathies predict function and guide precision therapy, Brain 145(12):4275-4286 (2022): 951 records screened, 437 variants included (141 epilepsy, 79 neuromuscular, 149 cardiac, 68 benign), literature searched to 28 April 2021, CC BY-NC"
+source: curated
+citation: "Brunklaus et al., Gene variant effects across sodium channelopathies predict function and guide precision therapy, Brain 145(12):4275-4286 (2022): 951 records screened, 437 variants included (141 epilepsy, 79 neuromuscular, 149 cardiac, 68 benign), literature searched to 28 April 2021, CC BY-NC"
 source_url: https://eprints.gla.ac.uk/262478
+source_urls: "https://eprints.gla.ac.uk/262478"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

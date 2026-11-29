@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "Wikipedia: Kissing number (table); Cohn-Li 2024 (dims 17-21); Ho 2026 (dim 19)"
+source: curated
+citation: "Wikipedia: Kissing number (table); Cohn-Li 2024 (dims 17-21); Ho 2026 (dim 19)"
 source_url: https://en.wikipedia.org/wiki/Kissing_number
+source_urls: "https://en.wikipedia.org/wiki/Kissing_number"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

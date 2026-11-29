@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "H. R. Thackeray, The Cap Set Problem: Up to Dimension 7 (arXiv 2206.09804); Romera-Paredes et al., FunSearch, Nature 625 (2024)"
-source_url: https://arxiv.org/pdf/2206.09804 ; https://www.nature.com/articles/s41586-023-06924-6.pdf
+source: curated
+citation: "H. R. Thackeray, The Cap Set Problem: Up to Dimension 7 (arXiv 2206.09804); Romera-Paredes et al., FunSearch, Nature 625 (2024)"
+source_url: https://arxiv.org/pdf/2206.09804
+source_urls: "https://arxiv.org/pdf/2206.09804 ; https://www.nature.com/articles/s41586-023-06924-6.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

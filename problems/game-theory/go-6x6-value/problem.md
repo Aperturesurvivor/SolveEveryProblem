@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Kharma and Schintke, 'Solving Go under Positional Superko: Sound Proof Transfer and New Board Values', arXiv 2610.29414 (Oct 2026)"
+source: curated
+citation: "Kharma and Schintke, 'Solving Go under Positional Superko: Sound Proof Transfer and New Board Values', arXiv 2610.29414 (Oct 2026)"
 source_url: https://arxiv.org/pdf/2610.29414
+source_urls: "https://arxiv.org/pdf/2610.29414"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

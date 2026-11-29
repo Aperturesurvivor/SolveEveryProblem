@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: medium
-source: "Met Office, Arctic and Antarctic end-of-season report, October 2026 (discusses 2026 SIPN predictions); SIPN Sea Ice Outlook post-season reports (ARCUS)"
+source: curated
+citation: "Met Office, Arctic and Antarctic end-of-season report, October 2026 (discusses 2026 SIPN predictions); SIPN Sea Ice Outlook post-season reports (ARCUS)"
 source_url: https://www.metoffice.gov.uk/research/approach/monitoring/sea-ice/2026/arctic-and-antarctic-end-of-season-report---october-2026
+source_urls: "https://www.metoffice.gov.uk/research/approach/monitoring/sea-ice/2026/arctic-and-antarctic-end-of-season-report---october-2026"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

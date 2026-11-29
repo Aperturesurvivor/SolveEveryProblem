@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "ProteinGym v1.3 repository, clinical benchmark description (2,525 proteins for substitutions, 1,555 for indels; binary benign/pathogenic labels; AUC metric; dbNSFP 4.4a baselines)"
+source: curated
+citation: "ProteinGym v1.3 repository, clinical benchmark description (2,525 proteins for substitutions, 1,555 for indels; binary benign/pathogenic labels; AUC metric; dbNSFP 4.4a baselines)"
 source_url: https://github.com/OATML-Markslab/ProteinGym
+source_urls: "https://github.com/OATML-Markslab/ProteinGym"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

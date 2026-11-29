@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Li, Bright, Ganesh, A SAT Solver and Computer Algebra Attack on the Minimum Kochen-Specker Problem (arXiv 2306.13319v7)"
+source: curated
+citation: "Li, Bright, Ganesh, A SAT Solver and Computer Algebra Attack on the Minimum Kochen-Specker Problem (arXiv 2306.13319v7)"
 source_url: https://arxiv.org/html/2306.13319v7
+source_urls: "https://arxiv.org/html/2306.13319v7"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

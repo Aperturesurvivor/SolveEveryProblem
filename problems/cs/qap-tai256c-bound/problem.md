@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "QAPLIB news page; Exceptionally Difficult Binary Quadratic Optimization Problem with Symmetry (arXiv 2401.09439)"
+source: curated
+citation: "QAPLIB news page; Exceptionally Difficult Binary Quadratic Optimization Problem with Symmetry (arXiv 2401.09439)"
 source_url: https://qaplib.mgi.polymtl.ca/news.html
+source_urls: "https://qaplib.mgi.polymtl.ca/news.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

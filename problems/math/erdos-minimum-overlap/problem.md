@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "Optimization Constants in Mathematics #1b; White 2022 (lower); AlphaEvolve 2025, TTT-Discover 2026, Atris Labs 2026 (upper)"
+source: curated
+citation: "Optimization Constants in Mathematics #1b; White 2022 (lower); AlphaEvolve 2025, TTT-Discover 2026, Atris Labs 2026 (upper)"
 source_url: https://teorth.github.io/optimizationproblems/constants/1b.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/1b.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

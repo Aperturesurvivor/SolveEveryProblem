@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Čížek, Balko, Schmid, 'Massively Parallel Proof-Number Search for Impartial Games and Beyond', arXiv 2511.10339 (Nov 2025, AAAI 2026)"
+source: curated
+citation: "Čížek, Balko, Schmid, 'Massively Parallel Proof-Number Search for Impartial Games and Beyond', arXiv 2511.10339 (Nov 2025, AAAI 2026)"
 source_url: https://arxiv.org/pdf/2511.10339
+source_urls: "https://arxiv.org/pdf/2511.10339"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

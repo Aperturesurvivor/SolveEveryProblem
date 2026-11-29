@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "M. Grassl, codetables.de bounds tables (mirror at University of Bayreuth)"
+source: curated
+citation: "M. Grassl, codetables.de bounds tables (mirror at University of Bayreuth)"
 source_url: https://www.algorithm.uni-bayreuth.de/en/research/Coding_Theory/Bounds/index.html
+source_urls: "https://www.algorithm.uni-bayreuth.de/en/research/Coding_Theory/Bounds/index.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

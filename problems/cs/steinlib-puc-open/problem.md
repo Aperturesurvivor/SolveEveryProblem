@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Feng et al., FrontierCO (ICLR 2026, arXiv 2505.16952); SteinLib"
-source_url: https://arxiv.org/pdf/2505.16952 ; https://steinlib.zib.de/steinlib.php
+source: curated
+citation: "Feng et al., FrontierCO (ICLR 2026, arXiv 2505.16952); SteinLib"
+source_url: https://arxiv.org/pdf/2505.16952
+source_urls: "https://arxiv.org/pdf/2505.16952 ; https://steinlib.zib.de/steinlib.php"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

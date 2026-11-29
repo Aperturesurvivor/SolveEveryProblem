@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Skrinjar et al., Have protein-ligand cofolding methods moved beyond memorisation? bioRxiv 2025.02.03.636309 (Runs N' Poses: 2,600 systems released after the 30 Sep 2021 training cutoff, annotated by training-set similarity)"
+source: curated
+citation: "Skrinjar et al., Have protein-ligand cofolding methods moved beyond memorisation? bioRxiv 2025.02.03.636309 (Runs N' Poses: 2,600 systems released after the 30 Sep 2021 training cutoff, annotated by training-set similarity)"
 source_url: https://www.biorxiv.org/content/10.1101/2025.02.03.636309.full.pdf
+source_urls: "https://www.biorxiv.org/content/10.1101/2025.02.03.636309.full.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

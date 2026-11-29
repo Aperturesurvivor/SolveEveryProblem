@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Romera-Paredes et al., Mathematical discoveries from program search with large language models (FunSearch), Nature 625 (2024)"
+source: curated
+citation: "Romera-Paredes et al., Mathematical discoveries from program search with large language models (FunSearch), Nature 625 (2024)"
 source_url: https://www.nature.com/articles/s41586-023-06924-6.pdf
+source_urls: "https://www.nature.com/articles/s41586-023-06924-6.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

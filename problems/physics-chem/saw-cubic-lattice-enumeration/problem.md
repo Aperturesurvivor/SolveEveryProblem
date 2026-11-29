@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Schram, Barkema, Bisseling, Exact enumeration of self-avoiding walks, arXiv:1104.2184 (2011); OEIS A001412; arXiv:1703.09340 (2017) for BCC/FCC records"
-source_url: https://oeis.org/A001412 ; https://arxiv.org/pdf/1703.09340
+source: curated
+citation: "Schram, Barkema, Bisseling, Exact enumeration of self-avoiding walks, arXiv:1104.2184 (2011); OEIS A001412; arXiv:1703.09340 (2017) for BCC/FCC records"
+source_url: https://oeis.org/A001412
+source_urls: "https://oeis.org/A001412 ; https://arxiv.org/pdf/1703.09340"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

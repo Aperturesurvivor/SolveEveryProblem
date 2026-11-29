@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Song and Müller, 'An Enhanced Solver for the Game of Amazons', IEEE TCIAIG 2014 preprint (Table I marks 5x7, 6x5, 6x6, 6x7 as unsolved)"
+source: curated
+citation: "Song and Müller, 'An Enhanced Solver for the Game of Amazons', IEEE TCIAIG 2014 preprint (Table I marks 5x7, 6x5, 6x6, 6x7 as unsolved)"
 source_url: https://webdocs.cs.ualberta.ca/~mmueller/ps/2014/2014-TCIAIG-amazons_solver-preprint.pdf
+source_urls: "https://webdocs.cs.ualberta.ca/~mmueller/ps/2014/2014-TCIAIG-amazons_solver-preprint.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

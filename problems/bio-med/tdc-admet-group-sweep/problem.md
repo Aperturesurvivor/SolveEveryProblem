@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "Therapeutics Data Commons, ADMET Benchmark Group overview (22 datasets, scaffold split with 20% test, AUROC/AUPRC for classification, MAE or Spearman for regression)"
+source: curated
+citation: "Therapeutics Data Commons, ADMET Benchmark Group overview (22 datasets, scaffold split with 20% test, AUROC/AUPRC for classification, MAE or Spearman for regression)"
 source_url: https://tdc2-website-ara8agcycyfvapd0.eastus-01.azurewebsites.net/benchmark/admet_group/overview
+source_urls: "https://tdc2-website-ara8agcycyfvapd0.eastus-01.azurewebsites.net/benchmark/admet_group/overview"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

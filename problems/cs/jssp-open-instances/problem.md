@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "JSPLIB benchmark table (scheduleopt.github.io); Coupvent des Graviers et al., Updating Lower and Upper Bounds for the JSSP Test Instances (arXiv 2504.16106)"
-source_url: https://scheduleopt.github.io/benchmarks/jsplib/ ; https://arxiv.org/abs/2504.16106
+source: curated
+citation: "JSPLIB benchmark table (scheduleopt.github.io); Coupvent des Graviers et al., Updating Lower and Upper Bounds for the JSSP Test Instances (arXiv 2504.16106)"
+source_url: https://scheduleopt.github.io/benchmarks/jsplib/
+source_urls: "https://scheduleopt.github.io/benchmarks/jsplib/ ; https://arxiv.org/abs/2504.16106"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

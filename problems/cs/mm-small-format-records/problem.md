@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "A. Sedoglavic, Yet another catalogue of fast matrix multiplication algorithms"
+source: curated
+citation: "A. Sedoglavic, Yet another catalogue of fast matrix multiplication algorithms"
 source_url: https://fmm.univ-lille.fr/
+source_urls: "https://fmm.univ-lille.fr/"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

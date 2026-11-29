@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "Paul et al., Int J Mol Sci 26(17):8399 (2025), CC BY: 156 CDKL5 missense variants, predicted folding and binding free-energy changes, cut-offs set from 4 benign and 9 pathogenic variants, 43 VUS"
+source: curated
+citation: "Paul et al., Int J Mol Sci 26(17):8399 (2025), CC BY: 156 CDKL5 missense variants, predicted folding and binding free-energy changes, cut-offs set from 4 benign and 9 pathogenic variants, 43 VUS"
 source_url: https://www.mdpi.com/1422-0067/26/17/8399
+source_urls: "https://www.mdpi.com/1422-0067/26/17/8399"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 
@@ -36,7 +38,7 @@ Kind: `proposal`. none: output is a reviewed proposal, with a pre-registered pre
 
 Hand in a proposal that (a) selects the variant panel to measure, deliberately spanning the predicted free-energy range and including the 43 VUS where predictions disagree with clinical classification, (b) specifies both a stability readout and a kinase-activity readout with substrate and replicate counts, (c) pre-registers the predicted rank order and the correlation that would support the cut-offs, (d) states the correlation threshold and sample size below which the free-energy approach should be considered unsupported, and (e) addresses whether stability is even the dominant mechanism for this kinase. Pass if two independent reviewers judge the panel informative, the two readouts jointly able to separate stability loss from catalytic loss, and the falsification criterion stated in advance.
 
-## Why no lab is needed
+## What needs a lab, and what does not
 
 Panel selection, structural modelling, prediction and power analysis are computational; only the measurements need a lab.
 
@@ -49,4 +51,4 @@ Review should test the hypothesis, not just the protocol: a variant can be stabl
 - [ ] Still open: no published solution found (record the search and its date).
 - [ ] A formal checker is used if one exists for this kind; otherwise the file says why none applies.
 - [ ] The success test is checkable by a stranger and means what the problem says (three reviewers on different models).
-- [ ] No lab, clinic, private data, paid compute or account in anyone's name is needed.
+- [ ] The proposal has every section in `docs/beyond-lean.md` and the four-item rubric from three reviewers on different models; it stays `proposed`, never a result.

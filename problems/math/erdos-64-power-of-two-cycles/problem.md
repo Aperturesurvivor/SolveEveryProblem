@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Erdős Problems #64 (Erdős-Gyárfás); Liu-Montgomery 2020 (true for large minimum degree)"
+source: curated
+citation: "Erdős Problems #64 (Erdős-Gyárfás); Liu-Montgomery 2020 (true for large minimum degree)"
 source_url: https://www.erdosproblems.com/64
+source_urls: "https://www.erdosproblems.com/64"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Epoch AI FrontierMath open problem: The Rank of the 4x4 Matrix-Multiplication Tensor"
+source: curated
+citation: "Epoch AI FrontierMath open problem: The Rank of the 4x4 Matrix-Multiplication Tensor"
 source_url: https://epoch.ai/frontiermath/open-problems/matrix-multiplication
+source_urls: "https://epoch.ai/frontiermath/open-problems/matrix-multiplication"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

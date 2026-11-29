@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "QMBL: the Quantum Many-Body Leaderboard, arXiv:2610.22387 (Oct 2026); live site qmbl.org with Open Problems benchmark"
-source_url: https://www.qmbl.org ; https://qmbl.org/llms.txt ; https://arxiv.org/pdf/2610.22387
+source: curated
+citation: "QMBL: the Quantum Many-Body Leaderboard, arXiv:2610.22387 (Oct 2026); live site qmbl.org with Open Problems benchmark"
+source_url: https://www.qmbl.org
+source_urls: "https://www.qmbl.org ; https://qmbl.org/llms.txt ; https://arxiv.org/pdf/2610.22387"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

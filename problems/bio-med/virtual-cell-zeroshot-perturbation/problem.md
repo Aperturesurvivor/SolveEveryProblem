@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Arc Institute, The 2026 Virtual Cell Challenge: predicting perturbation responses in cell contexts a model has never seen (launched 20 Aug 2026; test release 22 Oct 2026; final submission 5 Nov 2026; six cell lines, three held back; cell-eval aggregate of six metrics); Ahlmann-Eltze, Huber & Anders, Nature Methods 22:1657-1661 (Aug 2025)"
+source: curated
+citation: "Arc Institute, The 2026 Virtual Cell Challenge: predicting perturbation responses in cell contexts a model has never seen (launched 20 Aug 2026; test release 22 Oct 2026; final submission 5 Nov 2026; six cell lines, three held back; cell-eval aggregate of six metrics); Ahlmann-Eltze, Huber & Anders, Nature Methods 22:1657-1661 (Aug 2025)"
 source_url: https://arcinstitute.org/news/virtual-cell-challenge-2026
+source_urls: "https://arcinstitute.org/news/virtual-cell-challenge-2026"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

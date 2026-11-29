@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "D. Porumbel, DIMACS Graphs: Benchmark Instances and Best Upper Bounds; Moalic and Gondran, Variations on Memetic Algorithms for Graph Coloring Problems (arXiv 1401.2184)"
-source_url: https://cedric.cnam.fr/~porumbed/graphs/ ; https://arxiv.org/abs/1401.2184v1
+source: curated
+citation: "D. Porumbel, DIMACS Graphs: Benchmark Instances and Best Upper Bounds; Moalic and Gondran, Variations on Memetic Algorithms for Graph Coloring Problems (arXiv 1401.2184)"
+source_url: https://cedric.cnam.fr/~porumbed/graphs/
+source_urls: "https://cedric.cnam.fr/~porumbed/graphs/ ; https://arxiv.org/abs/1401.2184v1"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

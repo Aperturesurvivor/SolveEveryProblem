@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Chen, Zhu, Long, A new lower bound for the sixth Schur number: S(6) >= 537 (arXiv 2610.31362); Heule, Schur Number Five (arXiv 1711.08076)"
-source_url: https://arxiv.org/pdf/2610.31362 ; https://ar5iv.arxiv.org/html/1711.08076
+source: curated
+citation: "Chen, Zhu, Long, A new lower bound for the sixth Schur number: S(6) >= 537 (arXiv 2610.31362); Heule, Schur Number Five (arXiv 1711.08076)"
+source_url: https://arxiv.org/pdf/2610.31362
+source_urls: "https://arxiv.org/pdf/2610.31362 ; https://ar5iv.arxiv.org/html/1711.08076"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

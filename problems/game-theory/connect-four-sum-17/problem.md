@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Tromp, 'John's Connect Four Playground' (results grid by board size); Böck, 'Strongly Solving 7x6 ConnectFour on Consumer Grade Hardware', arXiv 2507.05267 (Jul 2025)"
+source: curated
+citation: "Tromp, 'John's Connect Four Playground' (results grid by board size); Böck, 'Strongly Solving 7x6 ConnectFour on Consumer Grade Hardware', arXiv 2507.05267 (Jul 2025)"
 source_url: https://tromp.github.io/c4/c4.html
+source_urls: "https://tromp.github.io/c4/c4.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

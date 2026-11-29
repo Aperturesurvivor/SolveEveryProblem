@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Optimization Constants in Mathematics #40a; Lehmer 1933; Borwein-Dobrowolski-Mossinghoff 2007"
+source: curated
+citation: "Optimization Constants in Mathematics #40a; Lehmer 1933; Borwein-Dobrowolski-Mossinghoff 2007"
 source_url: https://teorth.github.io/optimizationproblems/constants/40a.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/40a.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

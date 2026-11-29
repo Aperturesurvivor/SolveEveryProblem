@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "QAPLIB (Polytechnique Montreal mirror), instance and news pages"
-source_url: https://qaplib.mgi.polymtl.ca/ ; https://qaplib.mgi.polymtl.ca/news.html
+source: curated
+citation: "QAPLIB (Polytechnique Montreal mirror), instance and news pages"
+source_url: https://qaplib.mgi.polymtl.ca/
+source_urls: "https://qaplib.mgi.polymtl.ca/ ; https://qaplib.mgi.polymtl.ca/news.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

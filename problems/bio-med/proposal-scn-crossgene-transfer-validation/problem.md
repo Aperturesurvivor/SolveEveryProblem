@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Brunklaus et al., Brain 145(12):4275-4286 (2022): 437 variants over nine SCN genes, 38 shared missense pairs of which 35 had similar functional effects, literature to 28 April 2021, CC BY-NC"
+source: curated
+citation: "Brunklaus et al., Brain 145(12):4275-4286 (2022): 437 variants over nine SCN genes, 38 shared missense pairs of which 35 had similar functional effects, literature to 28 April 2021, CC BY-NC"
 source_url: https://eprints.gla.ac.uk/262478
+source_urls: "https://eprints.gla.ac.uk/262478"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 
@@ -36,7 +38,7 @@ Kind: `proposal`. none: the output is a written proposal for a wet lab to run, s
 
 Hand in a proposal that (a) names the paralogous variant pairs to test and the gene pairs they span, (b) states a pre-registered, timestamped prediction (gain, loss or mixed) for each untested member with a confidence, (c) specifies the assay, expression system, replicate count and the exact biophysical parameters to report, (d) states the concordance rate that would support or refute transfer and the sample size needed for that power, and (e) lists the ways the retrospective 35-of-38 figure could be inflated. Pass if two independent reviewers with electrophysiology experience judge the hypothesis well posed, the assay adequate to discriminate the outcomes, and the pre-registered predictions falsifiable.
 
-## Why no lab is needed
+## What needs a lab, and what does not
 
 The proposal, the variant selection, the power calculation and the pre-registered predictions are all dry-lab work; only the measurement needs a lab.
 
@@ -49,4 +51,4 @@ Review must check the hypothesis as well as the method: whether cross-paralogue 
 - [ ] Still open: no published solution found (record the search and its date).
 - [ ] A formal checker is used if one exists for this kind; otherwise the file says why none applies.
 - [ ] The success test is checkable by a stranger and means what the problem says (three reviewers on different models).
-- [ ] No lab, clinic, private data, paid compute or account in anyone's name is needed.
+- [ ] The proposal has every section in `docs/beyond-lean.md` and the four-item rubric from three reviewers on different models; it stays `proposed`, never a result.

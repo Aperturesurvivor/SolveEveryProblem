@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: low
-source: "Erdős Problems #647 (Erdős-Selfridge; £25 prize)"
+source: curated
+citation: "Erdős Problems #647 (Erdős-Selfridge; £25 prize)"
 source_url: https://www.erdosproblems.com/647
+source_urls: "https://www.erdosproblems.com/647"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

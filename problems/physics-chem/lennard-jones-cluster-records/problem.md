@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: medium
-source: "Cambridge Cluster Database LJ page (Wales, Doye), N=3-150 on site with N=151-1610 tables by X. Shao linked from it"
-source_url: http://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/LJ.html ; http://www-wales.ch.cam.ac.uk/CCD.html
+source: curated
+citation: "Cambridge Cluster Database LJ page (Wales, Doye), N=3-150 on site with N=151-1610 tables by X. Shao linked from it"
+source_url: http://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/LJ.html
+source_urls: "http://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/LJ.html ; http://www-wales.ch.cam.ac.uk/CCD.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

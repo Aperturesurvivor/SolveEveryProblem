@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: medium
-source: "Aksu et al., GIFT-Eval (arXiv:2410.10393); Morpheus-2.0, arXiv:2610.24321 (Oct 2026), Tables 1 and 13"
+source: curated
+citation: "Aksu et al., GIFT-Eval (arXiv:2410.10393); Morpheus-2.0, arXiv:2610.24321 (Oct 2026), Tables 1 and 13"
 source_url: https://arxiv.org/pdf/2610.24321
+source_urls: "https://arxiv.org/pdf/2610.24321"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

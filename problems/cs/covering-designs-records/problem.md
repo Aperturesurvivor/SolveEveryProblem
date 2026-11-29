@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "D. Gordon, La Jolla Covering Repository (Zenodo snapshot, Mar 2024)"
-source_url: https://zenodo.org/records/10779737 ; https://ljcr.dmgordon.org/cover.html
+source: curated
+citation: "D. Gordon, La Jolla Covering Repository (Zenodo snapshot, Mar 2024)"
+source_url: https://zenodo.org/records/10779737
+source_urls: "https://zenodo.org/records/10779737 ; https://ljcr.dmgordon.org/cover.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

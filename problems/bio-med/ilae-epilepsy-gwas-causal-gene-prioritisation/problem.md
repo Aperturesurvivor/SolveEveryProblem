@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "ILAE Consortium on Complex Epilepsies, GWAS meta-analysis of over 29,000 people with epilepsy identifies 26 risk loci and subtype-specific genetic architecture, Nature Genetics 55:1471-1482 (31 Aug 2023), CC BY 4.0; summary statistics at epigad.org"
+source: curated
+citation: "ILAE Consortium on Complex Epilepsies, GWAS meta-analysis of over 29,000 people with epilepsy identifies 26 risk loci and subtype-specific genetic architecture, Nature Genetics 55:1471-1482 (31 Aug 2023), CC BY 4.0; summary statistics at epigad.org"
 source_url: https://eprints.gla.ac.uk/307631/1/307631.pdf
+source_urls: "https://eprints.gla.ac.uk/307631/1/307631.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

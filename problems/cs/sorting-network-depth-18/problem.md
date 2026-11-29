@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "C. Wang, Depth-13 Sorting Networks for 28 Channels (arXiv 2511.04107), Table 1"
+source: curated
+citation: "C. Wang, Depth-13 Sorting Networks for 28 Channels (arXiv 2511.04107), Table 1"
 source_url: https://arxiv.org/html/2511.04107v2
+source_urls: "https://arxiv.org/html/2511.04107v2"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

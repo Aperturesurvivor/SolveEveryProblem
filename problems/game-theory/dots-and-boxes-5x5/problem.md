@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Barker and Korf, 'Solving Dots-and-Boxes', AAAI 2012 (4x5 board is a tie, 'the largest game solved to date')"
+source: curated
+citation: "Barker and Korf, 'Solving Dots-and-Boxes', AAAI 2012 (4x5 board is a tie, 'the largest game solved to date')"
 source_url: https://mlanthology.org/aaai/2012/barker2012aaai-solving-a
+source_urls: "https://mlanthology.org/aaai/2012/barker2012aaai-solving-a"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

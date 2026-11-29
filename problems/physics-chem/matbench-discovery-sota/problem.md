@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Riebesell et al., Matbench Discovery (arXiv:2308.14920); live leaderboard matbench-discovery.materialsproject.org"
+source: curated
+citation: "Riebesell et al., Matbench Discovery (arXiv:2308.14920); live leaderboard matbench-discovery.materialsproject.org"
 source_url: https://matbench-discovery.materialsproject.org/
+source_urls: "https://matbench-discovery.materialsproject.org/"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

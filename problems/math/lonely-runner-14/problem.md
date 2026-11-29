@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Wikipedia: Lonely runner conjecture; Rosenfeld 2025 (8, 9), Trakulthongchai 2025 (9, 10), Sungkawichai-Trakulthongchai 2026 (11-13)"
+source: curated
+citation: "Wikipedia: Lonely runner conjecture; Rosenfeld 2025 (8, 9), Trakulthongchai 2025 (9, 10), Sungkawichai-Trakulthongchai 2026 (11-13)"
 source_url: https://en.wikipedia.org/wiki/Lonely_runner_conjecture
+source_urls: "https://en.wikipedia.org/wiki/Lonely_runner_conjecture"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Drakakis, Open problems in Costas arrays, arXiv:1102.5727"
+source: curated
+citation: "Drakakis, Open problems in Costas arrays, arXiv:1102.5727"
 source_url: https://arxiv.org/pdf/1102.5727
+source_urls: "https://arxiv.org/pdf/1102.5727"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

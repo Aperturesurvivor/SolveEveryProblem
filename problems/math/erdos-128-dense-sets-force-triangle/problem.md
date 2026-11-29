@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Erdős Problems #128; Razborov 2022 (true with 27/1024 in place of 1/50); Keevash-Sudakov 2006"
+source: curated
+citation: "Erdős Problems #128; Razborov 2022 (true with 27/1024 in place of 1/50); Keevash-Sudakov 2006"
 source_url: https://www.erdosproblems.com/128
+source_urls: "https://www.erdosproblems.com/128"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Vanoye et al., High-throughput evaluation of epilepsy-associated KCNQ2 variants reveals functional and pharmacological heterogeneity, JCI Insight (2022): 79 missense plus 2 in-frame deletions, automated patch clamp in a CHO-KCNQ3 line, 9,480 cells; RIKEE registry"
+source: curated
+citation: "Vanoye et al., High-throughput evaluation of epilepsy-associated KCNQ2 variants reveals functional and pharmacological heterogeneity, JCI Insight (2022): 79 missense plus 2 in-frame deletions, automated patch clamp in a CHO-KCNQ3 line, 9,480 cells; RIKEE registry"
 source_url: https://www.biorxiv.org/content/10.1101/2021.10.18.464842v1.full.pdf+html
+source_urls: "https://www.biorxiv.org/content/10.1101/2021.10.18.464842v1.full.pdf+html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

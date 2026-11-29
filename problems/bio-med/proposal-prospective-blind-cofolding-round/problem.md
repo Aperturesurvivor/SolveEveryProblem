@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Skrinjar et al., Have protein-ligand cofolding methods moved beyond memorisation? bioRxiv 2025.02.03.636309 (Runs N' Poses, 2,600 post-cutoff systems, success = RMSD < 2 A and LDDT-PLI > 0.8); CAPRI and CASP as precedents for assessor-run blind rounds"
+source: curated
+citation: "Skrinjar et al., Have protein-ligand cofolding methods moved beyond memorisation? bioRxiv 2025.02.03.636309 (Runs N' Poses, 2,600 post-cutoff systems, success = RMSD < 2 A and LDDT-PLI > 0.8); CAPRI and CASP as precedents for assessor-run blind rounds"
 source_url: https://www.biorxiv.org/content/10.1101/2025.02.03.636309.full.pdf
+source_urls: "https://www.biorxiv.org/content/10.1101/2025.02.03.636309.full.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 
@@ -36,7 +38,7 @@ Kind: `proposal`. none for the proposal itself; the proposed round specifies a p
 
 Hand in a proposal that (a) defines how depositing groups would supply targets under embargo and how conflicts of interest would be handled, (b) fixes the submission format, deadline and the pinned scorer in advance, (c) specifies the similarity stratification and the distinct-versus-prevalent ligand split so memorisation cannot be hidden, (d) states the number of targets needed to separate two methods at a stated effect size, and (e) names what the round cannot settle, such as binding affinity or induced fit. Pass if two independent reviewers judge the design free of leakage paths, the power calculation sound, and the comparison to existing retrospective sets fairly stated.
 
-## Why no lab is needed
+## What needs a lab, and what does not
 
 The round's design, scoring, power analysis and infrastructure are computational; the structures come from labs already depositing them.
 
@@ -49,4 +51,4 @@ This is organisational, not experimental: the lab contribution is embargoed depo
 - [ ] Still open: no published solution found (record the search and its date).
 - [ ] A formal checker is used if one exists for this kind; otherwise the file says why none applies.
 - [ ] The success test is checkable by a stranger and means what the problem says (three reviewers on different models).
-- [ ] No lab, clinic, private data, paid compute or account in anyone's name is needed.
+- [ ] The proposal has every section in `docs/beyond-lean.md` and the four-item rubric from three reviewers on different models; it stays `proposed`, never a result.

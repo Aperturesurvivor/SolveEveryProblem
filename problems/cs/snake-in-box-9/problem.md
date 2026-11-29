@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Orland et al., New Snake-in-the-Box Records via Snakepit Surgery and Learned Construction (arXiv 2607.15270)"
+source: curated
+citation: "Orland et al., New Snake-in-the-Box Records via Snakepit Surgery and Learned Construction (arXiv 2607.15270)"
 source_url: https://arxiv.org/pdf/2607.15270
+source_urls: "https://arxiv.org/pdf/2607.15270"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

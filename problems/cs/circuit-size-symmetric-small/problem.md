@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Kulikov, Pechenev, Slezkin, SAT-based Circuit Local Improvement (arXiv 2102.12579)"
+source: curated
+citation: "Kulikov, Pechenev, Slezkin, SAT-based Circuit Local Improvement (arXiv 2102.12579)"
 source_url: https://arxiv.org/pdf/2102.12579
+source_urls: "https://arxiv.org/pdf/2102.12579"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 
