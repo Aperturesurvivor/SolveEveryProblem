@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-78729-conjecture
-title: "Least $k > 0$ such that $(k+1)(k+2)\\cdots(k+n) + 1$ is prime: OeisA78729.conjecture"
+title: "OEIS A078729: OeisA78729.conjecture"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA78729.conjecture
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Least $k > 0$ such that $(k+1)(k+2)\cdots(k+n) + 1$ is prime: OeisA78729.conjecture
+# OEIS A078729: OeisA78729.conjecture
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/78729.lean#L101), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

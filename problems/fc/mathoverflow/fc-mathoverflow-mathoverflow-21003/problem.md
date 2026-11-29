@@ -15,7 +15,7 @@ citation: "FormalConjectures/Mathoverflow/21003.lean"
 source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Mathoverflow/21003.lean#L42
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
 declaration: Mathoverflow21003.mathoverflow_21003
-license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote MathOverflow, CC BY-SA)"
 ---
 
 # Mathoverflow 21003: Mathoverflow21003.mathoverflow_21003
@@ -24,8 +24,7 @@ Imported from [formal-conjectures](https://github.com/google-deepmind/formal-con
 
 ## Description
 
-Is there any polynomial $f(x, y) \in \mathbb{Q}[x, y]$ such that
-$f : \mathbb{Q} \times \mathbb{Q} \rightarrow \mathbb{Q}$ is a bijection?
+Not copied: the description in the source may quote MathOverflow, whose text is CC BY-SA. Read it in the source file linked above, which links the MathOverflow question.
 
 ## Formal statement (from the source)
 

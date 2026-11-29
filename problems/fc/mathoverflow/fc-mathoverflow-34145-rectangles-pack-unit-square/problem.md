@@ -15,7 +15,7 @@ citation: "FormalConjectures/Mathoverflow/34145.lean"
 source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Mathoverflow/34145.lean#L153
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
 declaration: Mathoverflow34145.rectangles_pack_unit_square
-license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote MathOverflow, CC BY-SA)"
 ---
 
 # Mathoverflow 34145: Mathoverflow34145.rectangles_pack_unit_square
@@ -24,8 +24,7 @@ Imported from [formal-conjectures](https://github.com/google-deepmind/formal-con
 
 ## Description
 
-Equivalently, can a unit square be packed with rectangles of width `1 / (n + 1)` and height
-`1 / (n + 2)`?
+Not copied: the description in the source may quote MathOverflow, whose text is CC BY-SA. Read it in the source file linked above, which links the MathOverflow question.
 
 ## Formal statement (from the source)
 

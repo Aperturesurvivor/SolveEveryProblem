@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-69004-conjecture2-variants-without-upper-bound
-title: "Number of times $n^2 + s^2$ is prime for positive integers $s < n$: OeisA69004.conjecture2.variants.without_upper_bound"
+title: "OEIS A069004: OeisA69004.conjecture2.variants.without_upper_bound"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA69004.conjecture2.variants.without_upper_bound
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Number of times $n^2 + s^2$ is prime for positive integers $s < n$: OeisA69004.conjecture2.variants.without_upper_bound
+# OEIS A069004: OeisA69004.conjecture2.variants.without_upper_bound
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/69004.lean#L118), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

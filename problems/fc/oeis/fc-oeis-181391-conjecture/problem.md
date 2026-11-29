@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-181391-conjecture
-title: "Van Eck's sequence (OEIS A181391): OeisA181391.conjecture"
+title: "OEIS A181391: OeisA181391.conjecture"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA181391.conjecture
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Van Eck's sequence (OEIS A181391): OeisA181391.conjecture
+# OEIS A181391: OeisA181391.conjecture
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/181391.lean#L109), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

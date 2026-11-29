@@ -15,7 +15,7 @@ citation: "FormalConjectures/Mathoverflow/235893.lean"
 source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Mathoverflow/235893.lean#L207
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
 declaration: Mathoverflow235893.mathoverflow_235893
-license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote MathOverflow, CC BY-SA)"
 ---
 
 # Mathoverflow 235893: Mathoverflow235893.mathoverflow_235893
@@ -24,9 +24,7 @@ Imported from [formal-conjectures](https://github.com/google-deepmind/formal-con
 
 ## Description
 
-Assume for $n>1$, $f:\mathbb{R}^n\to\mathbb{R}^n$ is a bijection, where $\mathbb{R}^n$ is equipped
-with the standard topology. Does the connectedness of (the induced power set map) $f$ imply
-that of $f^{-1}$?
+Not copied: the description in the source may quote MathOverflow, whose text is CC BY-SA. Read it in the source file linked above, which links the MathOverflow question.
 
 ## Formal statement (from the source)
 

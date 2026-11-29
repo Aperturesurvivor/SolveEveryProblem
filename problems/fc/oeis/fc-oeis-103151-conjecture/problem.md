@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-103151-conjecture
-title: "Number of decompositions of $2n+1$ into $2p+q$, where $p$ and $q$ are both odd primes: OeisA103151.conjecture"
+title: "OEIS A103151: OeisA103151.conjecture"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA103151.conjecture
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Number of decompositions of $2n+1$ into $2p+q$, where $p$ and $q$ are both odd primes: OeisA103151.conjecture
+# OEIS A103151: OeisA103151.conjecture
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/103151.lean#L69), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

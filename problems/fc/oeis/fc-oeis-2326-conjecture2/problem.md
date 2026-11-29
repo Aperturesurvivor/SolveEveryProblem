@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-2326-conjecture2
-title: "Multiplicative order of 2 mod $2n+1$: OeisA2326.conjecture2"
+title: "OEIS A002326: OeisA2326.conjecture2"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA2326.conjecture2
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Multiplicative order of 2 mod $2n+1$: OeisA2326.conjecture2
+# OEIS A002326: OeisA2326.conjecture2
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/2326.lean#L96), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

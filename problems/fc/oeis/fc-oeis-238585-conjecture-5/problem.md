@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-238585-conjecture-5
-title: "Number of primes $p < n$ with $\\text{prime}(p)^2 + (\\text{prime}(n) - 1)^2$ prime: OeisA238585.conjecture_5"
+title: "OEIS A238585: OeisA238585.conjecture_5"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA238585.conjecture_5
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime: OeisA238585.conjecture_5
+# OEIS A238585: OeisA238585.conjecture_5
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/238585.lean#L133), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

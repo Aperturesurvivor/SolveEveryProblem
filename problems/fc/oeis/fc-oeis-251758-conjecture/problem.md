@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-251758-conjecture
-title: "Floor of $n^2$ divided by the sum of products of consecutive divisors of $n$: OeisA251758.conjecture"
+title: "OEIS A251758: OeisA251758.conjecture"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA251758.conjecture
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Floor of $n^2$ divided by the sum of products of consecutive divisors of $n$: OeisA251758.conjecture
+# OEIS A251758: OeisA251758.conjecture
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/251758.lean#L71), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

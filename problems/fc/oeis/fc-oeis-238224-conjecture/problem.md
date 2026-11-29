@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-238224-conjecture
-title: "Pairs $\\{j, k\\}$ with $0 < j < k \\le n$, $k \\equiv 1 \\pmod j$, and $\\pi(jn) \\mid \\pi(kn)$: OeisA238224.conjecture"
+title: "OEIS A238224: OeisA238224.conjecture"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA238224.conjecture
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Pairs $\{j, k\}$ with $0 < j < k \le n$, $k \equiv 1 \pmod j$, and $\pi(jn) \mid \pi(kn)$: OeisA238224.conjecture
+# OEIS A238224: OeisA238224.conjecture
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/238224.lean#L61), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

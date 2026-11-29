@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-1146-conjecture
-title: "$a(n) = 2^(2^n)$: OeisA1146.conjecture"
+title: "OEIS A001146: OeisA1146.conjecture"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA1146.conjecture
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# $a(n) = 2^(2^n)$: OeisA1146.conjecture
+# OEIS A001146: OeisA1146.conjecture
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/1146.lean#L91), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
