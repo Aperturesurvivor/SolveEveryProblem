@@ -3,36 +3,44 @@
 
 Usage: python3 -I tools/verify/c7_independent.py <certificate.json>
 
-Certificate JSON: {"factors": [{"k": k, "set": [[x1, ..., xk], ...]}, ...]} with entries 0..6.
-Each factor must be an independent set in C7^k (strong product): two distinct tuples are
-adjacent when every coordinate differs by 0 or +-1 mod 7. The product of independent sets is
-independent in the product power, so the certificate shows alpha(C7^K) >= M with K the sum of
-the k and M the product of the set sizes, and Theta(C7) >= M^(1/K). The verifier reports K, M
-and the bound. Compare with the frozen record exactly: the bound beats a record R when M > R^K.
+Certificate JSON: {"factors": [{"k": k, "set": [[x1, ..., xk], ...]}, ...]} with JSON integer
+entries 0..6, 1 to 1000 factors, 1 <= k <= 20 and a non-empty set of at most 200000 tuples per
+factor. Each factor must be an independent set in C7^k (strong product): two distinct tuples
+are adjacent when every coordinate differs by 0 or +-1 mod 7. The product of independent sets
+is independent in the product power, so the certificate shows alpha(C7^K) >= M with K the sum
+of the k and M the product of the set sizes, and Theta(C7) >= M^(1/K). The verifier reports K,
+M and the bound. Compare with the frozen record exactly: the bound beats a record R when
+M > R^K.
 """
-import itertools, json, math, sys, pathlib
+import itertools, math, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from common import report, malformed  # noqa: E402
+from common import report, malformed, run, load_json, json_int, json_list, Malformed  # noqa: E402
 
 NAME = "c7_independent"
 SHIFTS = (-1, 0, 1)
+MAX_FACTORS, MAX_K, MAX_SET = 1000, 20, 200_000
+MAX_WORK = 50_000_000
 
 
 def independent(k, pts):
     s = set(pts)
     if len(s) != len(pts):
         return "a tuple is repeated"
-    if 3 ** k <= len(pts):
+    pair_work = len(pts) * (len(pts) - 1) // 2
+    nbr_work = len(pts) * 3 ** k
+    if min(pair_work, nbr_work) > MAX_WORK:
+        raise Malformed(f"a factor with k = {k} and {len(pts)} tuples is too large to check here")
+    if pair_work <= nbr_work:
+        for x, y in itertools.combinations(pts, 2):
+            if all((a - b) % 7 in (0, 1, 6) for a, b in zip(x, y)):
+                return f"{list(x)} and {list(y)} are adjacent"
+    else:
         for x in pts:
             for d in itertools.product(SHIFTS, repeat=k):
                 if any(d):
                     y = tuple((a + b) % 7 for a, b in zip(x, d))
                     if y in s:
                         return f"{list(x)} and {list(y)} are adjacent"
-    else:
-        for x, y in itertools.combinations(pts, 2):
-            if all((a - b) % 7 in (0, 1, 6) for a, b in zip(x, y)):
-                return f"{list(x)} and {list(y)} are adjacent"
     return None
 
 
@@ -40,17 +48,32 @@ def main():
     if len(sys.argv) != 2:
         malformed(NAME, "usage: c7_independent.py <certificate.json>")
     path = sys.argv[1]
-    try:
-        cert = json.load(open(path, encoding="utf-8"))
-        factors = []
-        for f in cert["factors"]:
-            k = int(f["k"])
-            pts = [tuple(int(v) for v in t) for t in f["set"]]
-            if k < 1 or not pts or any(len(t) != k or min(t) < 0 or max(t) > 6 for t in pts):
-                raise ValueError("bad factor")
-            factors.append((k, pts))
-    except (ValueError, KeyError, TypeError, json.JSONDecodeError) as e:
-        malformed(NAME, str(e))
+    cert = load_json(path)
+    if type(cert) is not dict:
+        raise Malformed("top level must be a JSON object")
+    raw = json_list(cert.get("factors"), "factors")
+    if not 1 <= len(raw) <= MAX_FACTORS:
+        raise Malformed(f"need 1 to {MAX_FACTORS} factors")
+    factors = []
+    for idx, f in enumerate(raw):
+        if type(f) is not dict:
+            raise Malformed(f"factor {idx} must be a JSON object")
+        k = json_int(f.get("k"), f"factor {idx} k")
+        if not 1 <= k <= MAX_K:
+            raise Malformed(f"factor {idx}: k must be between 1 and {MAX_K}")
+        tuples = json_list(f.get("set"), f"factor {idx} set")
+        if not 1 <= len(tuples) <= MAX_SET:
+            raise Malformed(f"factor {idx}: the set must hold 1 to {MAX_SET} tuples")
+        pts = []
+        for t in tuples:
+            t = json_list(t, f"factor {idx} tuple")
+            if len(t) != k:
+                raise Malformed(f"factor {idx}: every tuple must have {k} entries")
+            t = tuple(json_int(v, f"factor {idx} entry") for v in t)
+            if min(t) < 0 or max(t) > 6:
+                raise Malformed(f"factor {idx}: entries must be 0..6")
+            pts.append(t)
+        factors.append((k, pts))
     K, M = 0, 1
     for idx, (k, pts) in enumerate(factors):
         why = independent(k, pts)
@@ -58,9 +81,9 @@ def main():
             report(NAME, path, False, reason=f"factor {idx}: {why}")
         K += k
         M *= len(pts)
-    report(NAME, path, True, K=K, M=str(M), bound=math.exp(math.log(M) / K),
-           note="compare M > R^K exactly")
+    report(NAME, path, True, K=K, M=str(M), bound=repr(math.exp(math.log(M) / K)),
+           note="the bound is rounded; compare M > R^K exactly")
 
 
 if __name__ == "__main__":
-    main()
+    run(NAME, main)
