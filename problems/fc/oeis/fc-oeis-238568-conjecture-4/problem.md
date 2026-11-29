@@ -1,32 +1,34 @@
 ---
 id: fc-oeis-238568-conjecture-4
-title: "Number of positive integers $k < n$ such that $n^2 - \\pi(k n)$ is prime"
+title: "Number of positive integers $k < n$ such that $n^2 - \\pi(k n)$ is prime: OeisA238568.conjecture_4"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/238568.lean#L90
+citation: "FormalConjectures/OEIS/238568.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/238568.lean#L91
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: conjecture_4
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: OeisA238568.conjecture_4
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Number of positive integers $k < n$ such that $n^2 - \pi(k n)$ is prime
+# Number of positive integers $k < n$ such that $n^2 - \pi(k n)$ is prime: OeisA238568.conjecture_4
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/238568.lean#L90), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/238568.lean#L91), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Conjecture (iii), part 1: If $n > 2$, then $\pi(n^2) - \pi(k n)$ is prime for some $0 < k < n$.
+Not copied: the description in the source quotes OEIS, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, or at [OEIS](https://oeis.org/A238568).
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `conjecture_4` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `OeisA238568.conjecture_4` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem conjecture_4 (n : ℕ) (hn : 2 < n) :
@@ -42,4 +44,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

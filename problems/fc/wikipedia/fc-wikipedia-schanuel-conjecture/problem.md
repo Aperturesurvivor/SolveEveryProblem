@@ -1,34 +1,34 @@
 ---
 id: fc-wikipedia-schanuel-conjecture
-title: "Schanuel's Conjecture"
+title: "Schanuel's Conjecture: Schanuel.schanuel_conjecture"
 field: math
 subfield: "number theory; special functions"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Schanuel.lean#L38
+citation: "FormalConjectures/Wikipedia/Schanuel.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Schanuel.lean#L39
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: schanuel_conjecture
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Schanuel.schanuel_conjecture
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Schanuel's Conjecture
+# Schanuel's Conjecture: Schanuel.schanuel_conjecture
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Schanuel.lean#L38), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Schanuel.lean#L39), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Given any set of $n$ complex numbers $\{z_1, ..., z_n\}$ that are linearly independent over
-$\mathbb{Q}$, the field extension $\mathbb{Q}(z_1, ..., z_n, e^{z_1}, ..., e^{z_n})$
-has transcendence degree at least $n$ over $\mathbb{Q}$.
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `schanuel_conjecture` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Schanuel.schanuel_conjecture` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem schanuel_conjecture (n : ℕ) (z : Fin n → ℂ) (h : LinearIndependent ℚ z) :
@@ -43,4 +43,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

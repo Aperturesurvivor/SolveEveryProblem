@@ -1,26 +1,28 @@
 ---
 id: fc-other-beavermatholympiad-beaver-math-olympiad-problem-2-antihydra
-title: "Beaver Math Olympiad (BMO)"
+title: "Beaver Math Olympiad (BMO): BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra"
 field: math
 subfield: "combinatorics; number theory; computer science"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Other/BeaverMathOlympiad.lean#L97
+citation: "FormalConjectures/Other/BeaverMathOlympiad.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Other/BeaverMathOlympiad.lean#L98
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: beaver_math_olympiad_problem_2_antihydra
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Beaver Math Olympiad (BMO)
+# Beaver Math Olympiad (BMO): BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Other/BeaverMathOlympiad.lean#L97), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Other/BeaverMathOlympiad.lean#L98), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 [BMO#2](https://wiki.bbchallenge.org/wiki/Beaver_Math_Olympiad#2._Hydra_and_Antihydra)
 
@@ -40,7 +42,7 @@ contributors mxdys and Rachel Hunter on June 28th 2024.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `beaver_math_olympiad_problem_2_antihydra` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem beaver_math_olympiad_problem_2_antihydra (a : ℕ → ℕ) (b : ℕ → ℤ)
@@ -59,4 +61,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

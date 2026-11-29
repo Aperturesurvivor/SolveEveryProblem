@@ -1,32 +1,34 @@
 ---
 id: fc-wikipedia-feitthompsonprimeconjecture-feit-thompson-primes
-title: "Feit-Thompson conjecture on primes"
+title: "Feit-Thompson conjecture on primes: FeitThompsonPrimeConjecture.feit_thompson_primes"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FeitThompsonPrimeConjecture.lean#L33
+citation: "FormalConjectures/Wikipedia/FeitThompsonPrimeConjecture.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FeitThompsonPrimeConjecture.lean#L34
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: feit_thompson_primes
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: FeitThompsonPrimeConjecture.feit_thompson_primes
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Feit-Thompson conjecture on primes
+# Feit-Thompson conjecture on primes: FeitThompsonPrimeConjecture.feit_thompson_primes
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FeitThompsonPrimeConjecture.lean#L33), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FeitThompsonPrimeConjecture.lean#L34), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-There are no distinct primes $p$ and $q$ such that $\frac{q^p - 1}{q - 1}$ divides $\frac{p^q - 1}{p - 1}$
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `feit_thompson_primes` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `FeitThompsonPrimeConjecture.feit_thompson_primes` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem feit_thompson_primes (p q : ℕ) (hp : p.Prime) (hq : q.Prime) (h : p < q) :
@@ -41,4 +43,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

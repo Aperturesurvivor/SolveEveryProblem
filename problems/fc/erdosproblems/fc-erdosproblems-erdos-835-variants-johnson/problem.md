@@ -1,26 +1,28 @@
 ---
 id: fc-erdosproblems-erdos-835-variants-johnson
-title: "Erdős Problem 835: erdos_835.variants.johnson"
+title: "Erdős Problem 835: Erdos835.erdos_835.variants.johnson"
 field: math
 subfield: "combinatorics"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/835.lean#L68
+citation: "FormalConjectures/ErdosProblems/835.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/835.lean#L69
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: erdos_835.variants.johnson
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Erdos835.erdos_835.variants.johnson
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Erdős Problem 835: erdos_835.variants.johnson
+# Erdős Problem 835: Erdos835.erdos_835.variants.johnson
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/835.lean#L68), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/835.lean#L69), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 Alternative statement of Erdős Problem 835 using the chromatic number of the Johnson graph.
 This is equivalent to asking whether there exists $k > 2$ such that the chromatic number of the
@@ -28,7 +30,7 @@ Johnson graph $J(2k, k)$ is $k+1$.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `erdos_835.variants.johnson` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Erdos835.erdos_835.variants.johnson` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem erdos_835.variants.johnson : ∃ l,
@@ -45,4 +47,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

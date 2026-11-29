@@ -1,33 +1,34 @@
 ---
 id: fc-oeis-2-density-one
-title: "Density of ones in the Kolakoski sequence"
+title: "Density of ones in the Kolakoski sequence: OeisA2.density_one"
 field: math
 subfield: "number theory; computer science"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/2.lean#L136
+citation: "FormalConjectures/OEIS/2.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/2.lean#L137
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: density_one
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: OeisA2.density_one
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Density of ones in the Kolakoski sequence
+# Density of ones in the Kolakoski sequence: OeisA2.density_one
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/2.lean#L136), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/2.lean#L137), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-"It is an unsolved problem to show that the density of 1's is equal to 1/2."
-— [A000002](https://oeis.org/A000002)
+Not copied: the description in the source quotes OEIS, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, or at [OEIS](https://oeis.org/A000002).
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `density_one` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `OeisA2.density_one` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem density_one : {n : ℕ | a n = 1}.HasDensity (1 / 2 : ℝ)
@@ -41,4 +42,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

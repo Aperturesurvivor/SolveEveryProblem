@@ -1,37 +1,34 @@
 ---
 id: fc-wikipedia-beckfialaconjecture-beck-fiala-conjecture
-title: "Beck–Fiala theorem and conjecture"
+title: "Beck–Fiala theorem and conjecture: BeckFiala.beck_fiala_conjecture"
 field: math
 subfield: "combinatorics"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BeckFialaConjecture.lean#L87
+citation: "FormalConjectures/Wikipedia/BeckFialaConjecture.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BeckFialaConjecture.lean#L88
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: beck_fiala_conjecture
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: BeckFiala.beck_fiala_conjecture
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Beck–Fiala theorem and conjecture
+# Beck–Fiala theorem and conjecture: BeckFiala.beck_fiala_conjecture
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BeckFialaConjecture.lean#L87), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BeckFialaConjecture.lean#L88), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-**The Beck–Fiala conjecture**
-
-There exists a universal constant $C > 0$ such that every set system
-$S_1, \dots, S_m \subseteq [n]$ of degree at most $t$ admits a colouring
-$\chi \colon [n] \to \{-1, +1\}$ with
-$\left|\sum_{j \in S_i} \chi(j)\right| \le C \sqrt{t}$ for every $i$.
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `beck_fiala_conjecture` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `BeckFiala.beck_fiala_conjecture` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem beck_fiala_conjecture :
@@ -49,4 +46,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

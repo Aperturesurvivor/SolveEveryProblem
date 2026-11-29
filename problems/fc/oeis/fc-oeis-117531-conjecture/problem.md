@@ -1,32 +1,34 @@
 ---
 id: fc-oeis-117531-conjecture
-title: "Number of primes in $n$-th row of triangle $k^2 - k + p_n$"
+title: "Number of primes in $n$-th row of triangle $k^2 - k + p_n$: OeisA117531.conjecture"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/117531.lean#L126
+citation: "FormalConjectures/OEIS/117531.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/117531.lean#L127
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: conjecture
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: OeisA117531.conjecture
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Number of primes in $n$-th row of triangle $k^2 - k + p_n$
+# Number of primes in $n$-th row of triangle $k^2 - k + p_n$: OeisA117531.conjecture
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/117531.lean#L126), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/117531.lean#L127), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Conjecture: $a(n) < n$ for $n > 13$.
+Not copied: the description in the source quotes OEIS, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, or at [OEIS](https://oeis.org/A117531).
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `conjecture` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `OeisA117531.conjecture` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem conjecture (n : ℕ) (h : n > 13) : a n < n
@@ -40,4 +42,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

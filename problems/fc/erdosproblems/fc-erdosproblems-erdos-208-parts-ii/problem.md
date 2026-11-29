@@ -1,33 +1,35 @@
 ---
 id: fc-erdosproblems-erdos-208-parts-ii
-title: "Erdős Problem 208: erdos_208.parts.ii"
+title: "Erdős Problem 208: Erdos208.erdos_208.parts.ii"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/208.lean#L48
+citation: "FormalConjectures/ErdosProblems/208.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/208.lean#L49
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: erdos_208.parts.ii
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Erdos208.erdos_208.parts.ii
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Erdős Problem 208: erdos_208.parts.ii
+# Erdős Problem 208: Erdos208.erdos_208.parts.ii
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/208.lean#L48), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/208.lean#L49), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 Let $s_1 < s_2 < \dots$ be the sequence of squarefree numbers. Is it true that
 $s_{n + 1} - s_n \le (1 + o(1)) \cdot (\pi^2 / 6) \cdot \log (s_n) / \log (\log (s_n))$?
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `erdos_208.parts.ii` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Erdos208.erdos_208.parts.ii` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem erdos_208.parts.ii : ∃ (c : ℕ → ℝ), (c =o[atTop] (1 : ℕ → ℝ)) ∧ ∀ᶠ n in atTop,
@@ -42,4 +44,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

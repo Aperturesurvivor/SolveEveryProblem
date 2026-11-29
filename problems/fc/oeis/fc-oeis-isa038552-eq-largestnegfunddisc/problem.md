@@ -1,33 +1,34 @@
 ---
 id: fc-oeis-isa038552-eq-largestnegfunddisc
-title: "Conjectures associated with A038552"
+title: "Conjectures associated with A038552: OeisA38552.isA038552_eq_largestNegFundDisc"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/38552.lean#L122
+citation: "FormalConjectures/OEIS/38552.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/38552.lean#L123
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: isA038552_eq_largestNegFundDisc
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: OeisA38552.isA038552_eq_largestNegFundDisc
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Conjectures associated with A038552
+# Conjectures associated with A038552: OeisA38552.isA038552_eq_largestNegFundDisc
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/38552.lean#L122), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/38552.lean#L123), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-A038552 also gives the largest absolute value of negative fundamental discriminant
-for each class number.
+Not copied: the description in the source quotes OEIS, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, or at [OEIS](https://oeis.org/A038552).
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `isA038552_eq_largestNegFundDisc` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `OeisA38552.isA038552_eq_largestNegFundDisc` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem isA038552_eq_largestNegFundDisc {n k : ℕ} (h : IsA038552 n k) :
@@ -42,4 +43,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

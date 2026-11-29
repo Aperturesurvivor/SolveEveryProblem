@@ -1,26 +1,28 @@
 ---
 id: fc-erdosproblems-erdos-567-parts-iii
-title: "Erdős Problem 567: erdos_567.parts.iii"
+title: "Erdős Problem 567: Erdos567.erdos_567.parts.iii"
 field: math
 subfield: "combinatorics"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/567.lean#L77
+citation: "FormalConjectures/ErdosProblems/567.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/567.lean#L78
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: erdos_567.parts.iii
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Erdos567.erdos_567.parts.iii
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Erdős Problem 567: erdos_567.parts.iii
+# Erdős Problem 567: Erdos567.erdos_567.parts.iii
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/567.lean#L77), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/567.lean#L78), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 **Erdős Problem 567 (H5)**
 
@@ -28,7 +30,7 @@ Is $H_5$ ($C_5$ with two vertex-disjoint chords) Ramsey size linear?
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `erdos_567.parts.iii` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Erdos567.erdos_567.parts.iii` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem erdos_567.parts.iii : IsRamseySizeLinear H5
@@ -42,4 +44,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

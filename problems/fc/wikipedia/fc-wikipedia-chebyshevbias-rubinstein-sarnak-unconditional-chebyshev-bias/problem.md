@@ -1,35 +1,34 @@
 ---
 id: fc-wikipedia-chebyshevbias-rubinstein-sarnak-unconditional-chebyshev-bias
-title: "Chebyshev's bias"
+title: "Chebyshev's bias: ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChebyshevBias.lean#L95
+citation: "FormalConjectures/Wikipedia/ChebyshevBias.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChebyshevBias.lean#L96
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: rubinstein_sarnak_unconditional_chebyshev_bias
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Chebyshev's bias
+# Chebyshev's bias: ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChebyshevBias.lean#L95), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChebyshevBias.lean#L96), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Unconditional Rubinstein–Sarnak Chebyshev bias conjecture modulo $4$ (obtained by removing GRH
-and the linear independence hypothesis LI from Rubinstein and Sarnak's conditional theorem): the
-set of $n \in \mathbb{N}$ satisfying $\pi(n; 4, 3) > \pi(n; 4, 1)$ admits a logarithmic density
-$\delta \in (1/2, 1)$.
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `rubinstein_sarnak_unconditional_chebyshev_bias` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem rubinstein_sarnak_unconditional_chebyshev_bias :
@@ -44,4 +43,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

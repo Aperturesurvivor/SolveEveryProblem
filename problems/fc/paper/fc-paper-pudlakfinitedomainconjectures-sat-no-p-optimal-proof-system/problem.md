@@ -1,26 +1,28 @@
 ---
 id: fc-paper-pudlakfinitedomainconjectures-sat-no-p-optimal-proof-system
-title: "Pudlák's conjectures on incompleteness in the finite domain"
+title: "Pudlák's conjectures on incompleteness in the finite domain: PudlakFiniteDomain.sat_no_p_optimal_proof_system"
 field: math
 subfield: "logic; computer science"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L136
+citation: "FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L137
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: sat_no_p_optimal_proof_system
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: PudlakFiniteDomain.sat_no_p_optimal_proof_system
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Pudlák's conjectures on incompleteness in the finite domain
+# Pudlák's conjectures on incompleteness in the finite domain: PudlakFiniteDomain.sat_no_p_optimal_proof_system
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L136), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L137), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 **SAT has no p-optimal proof system** (Pudlák's conjecture `SAT` [Pu17]).
 
@@ -32,7 +34,7 @@ system for `SAT` whose soundness `T` cannot prove.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `sat_no_p_optimal_proof_system` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `PudlakFiniteDomain.sat_no_p_optimal_proof_system` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem sat_no_p_optimal_proof_system (L : DecisionProblem) (hL : IsCompleteFor NP L) :
@@ -47,4 +49,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

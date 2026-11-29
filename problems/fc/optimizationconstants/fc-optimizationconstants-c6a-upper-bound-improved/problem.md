@@ -1,32 +1,34 @@
 ---
 id: fc-optimizationconstants-c6a-upper-bound-improved
-title: "Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture"
+title: "Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture: Constant6a.c6a_upper_bound_improved"
 field: math
 subfield: "combinatorics"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OptimizationConstants/6a.lean#L66
+citation: "FormalConjectures/OptimizationConstants/6a.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OptimizationConstants/6a.lean#L67
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: c6a_upper_bound_improved
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Constant6a.c6a_upper_bound_improved
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture
+# Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture: Constant6a.c6a_upper_bound_improved
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OptimizationConstants/6a.lean#L66), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OptimizationConstants/6a.lean#L67), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 Can the best known upper bound $1/2$ be improved?
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `c6a_upper_bound_improved` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Constant6a.c6a_upper_bound_improved` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem c6a_upper_bound_improved : C6a < 1 / 2
@@ -40,4 +42,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

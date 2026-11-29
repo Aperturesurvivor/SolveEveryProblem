@@ -1,34 +1,34 @@
 ---
 id: fc-wikipedia-densityhypothesis-density-hypothesis-zeta-zeros
-title: "Density hypothesis for Riemann zeta zeros"
+title: "Density hypothesis for Riemann zeta zeros: DensityHypothesis.density_hypothesis_zeta_zeros"
 field: math
 subfield: "number theory; complex analysis"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DensityHypothesis.lean#L100
+citation: "FormalConjectures/Wikipedia/DensityHypothesis.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DensityHypothesis.lean#L101
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: density_hypothesis_zeta_zeros
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: DensityHypothesis.density_hypothesis_zeta_zeros
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Density hypothesis for Riemann zeta zeros
+# Density hypothesis for Riemann zeta zeros: DensityHypothesis.density_hypothesis_zeta_zeros
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DensityHypothesis.lean#L100), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DensityHypothesis.lean#L101), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Density Hypothesis: for every $\varepsilon > 0$, there exists $C > 0$ such that
-$N(\sigma, T) \le C \, T^{2(1 - \sigma) + \varepsilon}$ for all $\frac{1}{2} \le \sigma \le 1$
-and $T \ge 2$.
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `density_hypothesis_zeta_zeros` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `DensityHypothesis.density_hypothesis_zeta_zeros` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem density_hypothesis_zeta_zeros (ε : ℝ) (hε : 0 < ε) :
@@ -44,4 +44,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

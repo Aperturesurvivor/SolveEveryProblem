@@ -1,33 +1,34 @@
 ---
 id: fc-oeis-41-nopowerpartitionnumber
-title: "No powers as partition numbers"
+title: "No powers as partition numbers: OeisA41.noPowerPartitionNumber"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/41.lean#L49
+citation: "FormalConjectures/OEIS/41.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/41.lean#L50
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: noPowerPartitionNumber
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: OeisA41.noPowerPartitionNumber
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# No powers as partition numbers
+# No powers as partition numbers: OeisA41.noPowerPartitionNumber
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/41.lean#L49), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/41.lean#L50), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-There are no partition numbers $a(k)$ of the form $x^m$, with $x,m$ integers $>1$.
-See comment by Zhi-Wei Sun (Dec 02 2013).
+Not copied: the description in the source quotes OEIS, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, or at [OEIS](https://oeis.org/A000041).
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `noPowerPartitionNumber` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `OeisA41.noPowerPartitionNumber` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem noPowerPartitionNumber : ∀ k, ¬IsPerfectPower (partitionNumber k)
@@ -41,4 +42,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).
