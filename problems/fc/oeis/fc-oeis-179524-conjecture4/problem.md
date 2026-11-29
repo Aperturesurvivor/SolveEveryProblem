@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-179524-conjecture4
-title: "Central binomial sum $a(n) = \\sum_{k=0}^n (-4)^k \\binom{n}{k}^2 \\binom{n-k}{k}^2$: OeisA179524.conjecture4"
+title: "OEIS A179524: OeisA179524.conjecture4"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA179524.conjecture4
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$: OeisA179524.conjecture4
+# OEIS A179524: OeisA179524.conjecture4
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/179524.lean#L95), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

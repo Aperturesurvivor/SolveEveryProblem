@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-51903-conjecture1
-title: "Maximum exponent in the prime factorization of $n$: OeisA51903.conjecture1"
+title: "OEIS A051903: OeisA51903.conjecture1"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA51903.conjecture1
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Maximum exponent in the prime factorization of $n$: OeisA51903.conjecture1
+# OEIS A051903: OeisA51903.conjecture1
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/51903.lean#L69), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

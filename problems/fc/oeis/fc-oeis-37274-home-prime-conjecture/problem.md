@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-37274-home-prime-conjecture
-title: "Home primes (OEIS A037274): OeisA37274.home_prime_conjecture"
+title: "OEIS A037274: OeisA37274.home_prime_conjecture"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA37274.home_prime_conjecture
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Home primes (OEIS A037274): OeisA37274.home_prime_conjecture
+# OEIS A037274: OeisA37274.home_prime_conjecture
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/37274.lean#L59), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

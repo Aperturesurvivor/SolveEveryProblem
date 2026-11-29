@@ -15,7 +15,7 @@ citation: "FormalConjectures/Mathoverflow/434111.lean"
 source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Mathoverflow/434111.lean#L69
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
 declaration: MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence
-license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote MathOverflow, CC BY-SA)"
 ---
 
 # Are prime numbers among sums of prime numbers distributed as $\frac n{2\ln(n)}$?: MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence
@@ -24,8 +24,7 @@ Imported from [formal-conjectures](https://github.com/google-deepmind/formal-con
 
 ## Description
 
-Meštrović's original formulation [Me18, Conjecture 3.3]: the sequence of sums of the
-first $2m$ primes satisfies the Restricted Prime Number Theorem, $\pi(m, (S_{2m})) \sim \frac{m}{\ln m}$.
+Not copied: the description in the source may quote MathOverflow, whose text is CC BY-SA. Read it in the source file linked above, which links the MathOverflow question.
 
 ## Formal statement (from the source)
 

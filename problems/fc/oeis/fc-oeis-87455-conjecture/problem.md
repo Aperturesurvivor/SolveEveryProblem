@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-87455-conjecture
-title: "Expansion of $(1 - x)/(1 - 2 x + 3 x^2)$: OeisA87455.conjecture"
+title: "OEIS A087455: OeisA87455.conjecture"
 field: math
 subfield: "number theory; probability"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA87455.conjecture
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Expansion of $(1 - x)/(1 - 2 x + 3 x^2)$: OeisA87455.conjecture
+# OEIS A087455: OeisA87455.conjecture
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/87455.lean#L81), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

@@ -6,12 +6,14 @@ Usage: python3 -I tools/import/formal_conjectures.py <formal-conjectures checkou
 Reads every Lean file under FormalConjectures/, keeps declarations tagged
 `@[category research open, ...]`, and writes one problems/fc/<collection>/<id>/problem.md
 per declaration, with status `unvetted`. The checkout must be at the commit pinned in
-PINNED_COMMIT; the script refuses anything else, so a re-run is reproducible.
+PINNED_COMMIT; the script refuses anything else, and reads every file from that commit's
+tree (not the working tree), so local edits cannot leak in and a re-run is reproducible.
+Output is built in a temporary folder and swapped in at the end.
 
 Licence: formal-conjectures is Apache-2.0. Statements and docstrings are copied unchanged
 with attribution; see THIRD_PARTY.md.
 """
-import pathlib, re, shutil, subprocess, sys
+import pathlib, re, shutil, subprocess, sys, tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import vetting  # noqa: E402
@@ -59,7 +61,13 @@ def _wikipedia(path):
 
 
 # Collections whose descriptions quote share-alike sources: copy the Lean statement, link the text.
-COPY_LIMITED = {"oeis": _oeis, "wikipedia": _wikipedia}
+def _mathoverflow(path):
+    return ("Not copied: the description in the source may quote MathOverflow, whose text is CC BY-SA. "
+            "Read it in the source file linked above, which links the MathOverflow question.",
+            "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote MathOverflow, CC BY-SA)")
+
+
+COPY_LIMITED = {"oeis": _oeis, "wikipedia": _wikipedia, "mathoverflow": _mathoverflow}
 
 
 def slug(s):
@@ -74,20 +82,47 @@ def yaml_str(s):
 NS = re.compile(r"^[ \t]*(?:(?P<ns>namespace)[ \t]+(?P<nsname>[^\s]+)|(?P<sec>(?:noncomputable[ \t]+)?section)\b[ \t]*(?P<secname>[^\s]*)|(?P<end>end)\b[ \t]*(?P<endname>[^\s]*))[ \t]*$", re.M)
 ANSWER_DEF = re.compile(r"^[ \t]*(?:noncomputable[ \t]+|private[ \t]+|protected[ \t]+)*(?:def|abbrev|opaque)[ \t]+(?P<name>[^\s:(]*answer[^\s:(]*)[^\n]*?:=\s*(?:by\s+)?sorry[ \t]*$", re.M)
 VALUE_TEST = (
-    "Determine the value. Replace the `sorry` in the answer definition{defs} with an explicit value, and prove "
-    "the statement with that definition. The value must be written out: a numeral, `some`/`none` of one, a rational "
-    "or other explicit literal, or a formula built from these with ordinary arithmetic and standard named functions. "
-    "It must not mention the set, function or predicate that the statement describes, and must not use `sSup`, `sInf`, "
-    "`iSup`, `iInf`, `Classical.choose`, `Classical.epsilon`, `Nat.find` or a search run by `decide`. A value that is "
-    "not a numeral counts only if all three verifiers agree that it is in closed form. Without this rule the statement "
+    "Determine the value. Replace the `sorry` in the answer definition{defs} with an explicit term, and prove the "
+    "statement with that definition. The term must be self-contained: it adds no new definitions and refers to no "
+    "definition or theorem from the source file. It is a numeral, `some`/`none` of one, a rational or other explicit "
+    "literal, or, where the answer's type is a function, set or predicate, an explicit formula built from these with "
+    "ordinary arithmetic, logic and standard named functions. It must not use `sSup`, `sInf`, `iSup`, `iInf`, "
+    "`Finset.sup`, `Finset.inf`, `Finset.max'`, `Finset.min'`, `Nat.find`, `Nat.findGreatest`, `Nat.count`, "
+    "`Set.ncard`, `Set.encard`, `Classical.choose`, `Classical.some`, `Classical.epsilon`, `Exists.choose`, a search "
+    "run by `decide`, or an `if` or `dite` whose condition is the statement or part of it. A term that is not a "
+    "numeral counts only if all three verifiers agree that it is in closed form. Without this rule the statement "
     "could be closed by defining the answer as the quantity itself."
 )
 
 
-def namespace_at(text, pos):
-    """Fully qualified namespace in force at pos (Lean `namespace`/`section`/`end`)."""
+def blank_comments(text):
+    """Text with comments and string literals replaced by spaces, newlines and length kept."""
+    out, i, n, depth = [], 0, len(text), 0
+    while i < n:
+        if text.startswith("/-", i):
+            depth += 1; out.append("  "); i += 2; continue
+        if depth and text.startswith("-/", i):
+            depth -= 1; out.append("  "); i += 2; continue
+        if depth:
+            out.append("\n" if text[i] == "\n" else " "); i += 1; continue
+        if text.startswith("--", i):
+            j = text.find("\n", i); j = n if j < 0 else j
+            out.append(" " * (j - i)); i = j; continue
+        if text[i] == '"':
+            j = i + 1
+            while j < n and text[j] != '"' and text[j] != "\n":
+                j += 2 if text[j] == "\\" else 1
+            j = min(j + 1, n)
+            out.append(" " * (j - i)); i = j; continue
+        out.append(text[i]); i += 1
+    return "".join(out)
+
+
+def namespace_at(text, pos, code=None):
+    """Fully qualified namespace in force at pos (Lean `namespace`/`section`/`end`), ignoring comments."""
+    code = blank_comments(text) if code is None else code
     stack = []
-    for m in NS.finditer(text, 0, pos):
+    for m in NS.finditer(code, 0, pos):
         if m.group("ns"):
             stack.append(m.group("nsname"))
         elif m.group("sec"):
@@ -104,9 +139,10 @@ def qualify(ns, name):
 
 
 def parse_file(text):
+    code = blank_comments(text)
     answer_defs = {}
-    for a in ANSWER_DEF.finditer(text):
-        full = qualify(namespace_at(text, a.start()), a.group("name"))
+    for a in ANSWER_DEF.finditer(code):
+        full = qualify(namespace_at(text, a.start(), code), a.group("name"))
         answer_defs[a.group("name")] = full
     mod = MODDOC.search(text)
     moddoc = mod.group("doc").strip() if mod else ""
@@ -116,7 +152,7 @@ def parse_file(text):
             title = line[2:].strip()
             break
     out = []
-    for m in ATTR.finditer(text):
+    for m in ATTR.finditer(code):  # attributes inside comments do not count
         d = DECL.match(text, m.end())
         if not d or re.search(r"\n\s*(@\[|theorem\s|lemma\s|def\s)", d.group("stmt")):
             out.append(("UNPARSED", m.start()))
@@ -130,7 +166,7 @@ def parse_file(text):
         ams = [a.split()[1:] for a in attrs if a.startswith("AMS")]
         ams = [c for codes in ams for c in codes]
         stmt = d.group("stmt").strip()
-        ns = namespace_at(text, d.start("kw"))
+        ns = namespace_at(text, d.start("kw"), code)
         # answer defs the statement refers to, by short or qualified name
         used = sorted({full for short, full in answer_defs.items()
                        if re.search(r"(?<![\w.'])" + re.escape(short) + r"(?![\w'])", stmt)
@@ -152,18 +188,20 @@ def main(fc, root):
     commit = subprocess.run(["git", "-C", str(fc), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     if commit != PINNED_COMMIT:
         sys.exit(f"checkout is at {commit}, expected {PINNED_COMMIT}")
-    dirty = subprocess.run(["git", "-C", str(fc), "status", "--porcelain", "--untracked-files=all"],
-                           capture_output=True, text=True)
-    if dirty.returncode != 0 or dirty.stdout.strip():
-        sys.exit("checkout has local changes or untracked files; use a clean checkout of the pin")
+    # Read every file from the pinned commit's tree, not the working tree, so local edits,
+    # ignored or assume-unchanged files cannot leak in.
+    ls = subprocess.run(["git", "-C", str(fc), "ls-tree", "-r", "--name-only", PINNED_COMMIT, "FormalConjectures"],
+                        capture_output=True, text=True, check=True).stdout.split("\n")
+    files = sorted(f for f in ls if f.endswith(".lean"))
     out_dir = root / "problems" / "fc"
-    if out_dir.exists():
-        shutil.rmtree(out_dir)  # so problems dropped upstream or by a fix do not linger
+    build = pathlib.Path(tempfile.mkdtemp(prefix="fc-build-", dir=root / "problems"))
     rows, unparsed, seen = [], [], set()
-    for path in sorted((fc / "FormalConjectures").rglob("*.lean")):
-        rel = path.relative_to(fc).as_posix()
+    for rel in files:
+        path = pathlib.PurePosixPath(rel)
+        src = subprocess.run(["git", "-C", str(fc), "show", f"{PINNED_COMMIT}:{rel}"],
+                             capture_output=True, check=True).stdout.decode("utf-8")
         collection = rel.split("/")[1] if rel.count("/") >= 2 else "Other"
-        for e in parse_file(path.read_text(encoding="utf-8")):
+        for e in parse_file(src):
             if isinstance(e, tuple):
                 unparsed.append(f"{rel}:{e[1]}")
                 continue
@@ -176,9 +214,13 @@ def main(fc, root):
                 sys.exit(f"duplicate id {pid}")
             seen.add(pid)
             subfield = "; ".join(AMS.get(c, "AMS " + c) for c in e["ams"]) or "unclassified"
-            title = f"{e['title']}: {e['full']}" if e["title"] else e["full"]
+            if slug(collection) == "oeis":  # the module heading is the OEIS sequence name (CC BY-SA)
+                num = re.sub(r"\D", "", path.stem)
+                title = f"OEIS A{int(num):06d}: {e['full']}" if num else e["full"]
+            else:
+                title = f"{e['title']}: {e['full']}" if e["title"] else e["full"]
             url = SOURCE_URL.format(commit=commit, path=rel) + f"#L{e['line']}"
-            d = root / "problems" / "fc" / slug(collection) / pid
+            d = build / slug(collection) / pid
             d.mkdir(parents=True, exist_ok=True)
             if e["value"]:
                 defs = "".join(f" `{x}`" for x in e["answer_defs"])
@@ -241,9 +283,17 @@ The authoritative statement is the declaration `{e['full']}` in the source file 
 """
             body = vetting.apply(body, pid, VETTING)
             (d / "problem.md").write_text(body, encoding="utf-8")
-            rows.append({"id": pid, "path": (d / "problem.md").relative_to(root).as_posix(), "field": "math",
+            rows.append({"id": pid, "path": f"problems/fc/{slug(collection)}/{pid}/problem.md", "field": "math",
                          "subfield": subfield, "title": title, "kind": "proof", "checker": "Lean 4",
                          "status": "unvetted", "source": "formal-conjectures"})
+    # Swap the finished tree in, so a failed run leaves the old one untouched and nothing stale lingers.
+    if out_dir.exists():
+        old = out_dir.with_name("fc-old-" + build.name)
+        out_dir.rename(old)
+        build.rename(out_dir)
+        shutil.rmtree(old)
+    else:
+        build.rename(out_dir)
     print(f"imported {len(rows)} declarations; unparsed {len(unparsed)}", file=sys.stderr)
     for u in unparsed:
         print("UNPARSED", u, file=sys.stderr)

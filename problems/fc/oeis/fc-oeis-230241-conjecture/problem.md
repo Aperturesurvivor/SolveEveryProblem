@@ -1,6 +1,6 @@
 ---
 id: fc-oeis-230241-conjecture
-title: "Partitions $n = p + q$ with $p$, $3p - 10$, and $(p - 1)q - 1$ prime: OeisA230241.conjecture"
+title: "OEIS A230241: OeisA230241.conjecture"
 field: math
 subfield: "number theory"
 kind: proof
@@ -18,7 +18,7 @@ declaration: OeisA230241.conjecture
 license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Partitions $n = p + q$ with $p$, $3p - 10$, and $(p - 1)q - 1$ prime: OeisA230241.conjecture
+# OEIS A230241: OeisA230241.conjecture
 
 Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/230241.lean#L65), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 

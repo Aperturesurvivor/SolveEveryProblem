@@ -15,7 +15,7 @@ citation: "FormalConjectures/Mathoverflow/339137.lean"
 source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Mathoverflow/339137.lean#L53
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
 declaration: Mathoverflow339137.mathoverflow_339137
-license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote MathOverflow, CC BY-SA)"
 ---
 
 # Mathoverflow 339137: Mathoverflow339137.mathoverflow_339137
@@ -24,9 +24,7 @@ Imported from [formal-conjectures](https://github.com/google-deepmind/formal-con
 
 ## Description
 
-Let $P(x), Q(x) ∈ ℝ[x]$ be two monic polynomials with non-negative coefficients.
-If $R(x) = P(x)Q(x)$ is a $0,1$ polynomial (coefficients only from $\{0,1\}$), then $P(x)$ and $Q(x)$
-are also $0, 1$ polynomials.
+Not copied: the description in the source may quote MathOverflow, whose text is CC BY-SA. Read it in the source file linked above, which links the MathOverflow question.
 
 ## Formal statement (from the source)
 
