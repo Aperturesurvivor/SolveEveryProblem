@@ -1,8 +1,9 @@
 ---
 id: scn1a-variant-function
 title: How do SCN1A missense variants change the sodium channel?
+field: bio-med
 kind: program            # a group of units; each unit below has its own kind
-status: open
+status: unvetted
 review: pending          # meaning review not yet done; no unit is claimable until it passes
 reference: P35498 (UniProt canonical, 2,009 aa; transcript NM_001165963)
 units:
