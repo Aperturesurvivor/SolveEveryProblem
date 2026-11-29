@@ -1,0 +1,47 @@
+---
+id: fc-oeis-218656-conjecture-3
+title: "Partitions $2n + 1 = x + y$ with $x^4 + y^4$ prime"
+field: math
+subfield: "number theory"
+kind: proof
+checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
+status: unvetted
+review: pending
+difficulty: unrated
+agent_progress: unrated
+source: google-deepmind/formal-conjectures
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/218656.lean#L132
+source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+declaration: conjecture_3
+license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+---
+
+# Partitions $2n + 1 = x + y$ with $x^4 + y^4$ prime
+
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/218656.lean#L132), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+
+## Description (from the source)
+
+Conjecture: If $x^4 + y^4$ in the definition of $a(n)$ is replaced by $x^8 + y^8$, then the count
+is positive for all $n \ge 1$ except for $2n + 1 \in \{7, 9, 55, 73, 75, 105\}$
+(i.e., $n \in \{3, 4, 27, 36, 37, 52\}$).
+- _Thomas Ordowski_, Nov 03 2012; exceptions noted by _Mauro Fiorentini_, Sep 22 2023
+
+## Formal statement (from the source)
+
+The authoritative statement is the declaration `conjecture_3` in the source file above, which may use definitions and notation from that file.
+
+```lean
+theorem conjecture_3 (n : ℕ) (hn : 1 ≤ n) (h_exc : n ∉ ({3, 4, 27, 36, 37, 52} : Set ℕ)) :
+    ∃ x : ℕ, 1 ≤ x ∧ x ≤ n ∧ Nat.Prime (x ^ 8 + (2 * n + 1 - x) ^ 8)
+```
+
+## Success test
+
+Prove the statement, or prove its negation. The proof must compile against the source file at commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53` with toolchain `leanprover/lean4:v4.33.1`, contain no `sorry`, and use no axioms beyond `propext`, `Classical.choice` and `Quot.sound`. `native_decide` is not allowed. Three verifiers, each on a different model, must each check it (see `docs/build-brief.md` §6).
+
+## Vetting checklist (to promote from `unvetted` to `open`)
+
+- [ ] Still open: no published solution found (record the search).
+- [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] No lab needed (always true for this kind).

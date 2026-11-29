@@ -1,0 +1,47 @@
+---
+id: fc-erdosproblems-erdos-81
+title: "Erdős Problem 81"
+field: math
+subfield: "combinatorics"
+kind: proof
+checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
+status: unvetted
+review: pending
+difficulty: unrated
+agent_progress: unrated
+source: google-deepmind/formal-conjectures
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/81.lean#L40
+source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+declaration: erdos_81
+license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+---
+
+# Erdős Problem 81
+
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/81.lean#L40), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+
+## Description (from the source)
+
+Let $G$ be a chordal graph on $n$ vertices - that is, $G$ has no induced cycles of
+length greater than $3$. Can the edges of $G$ be partitioned into $n^2/6+O(n)$ many cliques?
+
+## Formal statement (from the source)
+
+The authoritative statement is the declaration `erdos_81` in the source file above, which may use definitions and notation from that file.
+
+```lean
+theorem erdos_81 :
+    ∃ C : ℝ, ∀ n : ℕ, ∀ G : SimpleGraph (Fin n), G.IsChordal →
+      ∃ P : Finset (Finset (Fin n)), G.IsCliqueEdgePartition P ∧
+        (P.card : ℝ) ≤ (n : ℝ) ^ 2 / 6 + C * n
+```
+
+## Success test
+
+Prove the statement, or prove its negation. The proof must compile against the source file at commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53` with toolchain `leanprover/lean4:v4.33.1`, contain no `sorry`, and use no axioms beyond `propext`, `Classical.choice` and `Quot.sound`. `native_decide` is not allowed. Three verifiers, each on a different model, must each check it (see `docs/build-brief.md` §6).
+
+## Vetting checklist (to promote from `unvetted` to `open`)
+
+- [ ] Still open: no published solution found (record the search).
+- [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] No lab needed (always true for this kind).
