@@ -1,0 +1,54 @@
+---
+id: fc-wikipedia-alspachconjecture-alspach-conjecture-variants-oberwolfach
+title: "Alspach's conjecture on cycle decompositions of complete graphs (1981; proved 2014): alspach_conjecture.variants.oberwolfach"
+field: math
+subfield: "combinatorics"
+kind: proof
+checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
+status: unvetted
+review: pending
+difficulty: unrated
+agent_progress: unrated
+source: google-deepmind/formal-conjectures
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AlspachConjecture.lean#L182
+source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+declaration: alspach_conjecture.variants.oberwolfach
+license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+---
+
+# Alspach's conjecture on cycle decompositions of complete graphs (1981; proved 2014): alspach_conjecture.variants.oberwolfach
+
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AlspachConjecture.lean#L182), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+
+## Description (from the source)
+
+**The Oberwolfach problem (Ringel 1967).**
+
+For odd $n$ and a $2$-regular graph $F$ on $n$ vertices, can $K_n$ be decomposed into
+$(n-1)/2$ spanning subgraphs isomorphic to $F$? The decomposition is known to be impossible for
+exactly two pairs with odd $n$ — $(9, C_4 + C_5)$ and $(11, C_3 + C_3 + C_5)$ — and is
+conjectured to exist in every other case. Known for all sufficiently large $n$ [GJKKO21].
+
+## Formal statement (from the source)
+
+The authoritative statement is the declaration `alspach_conjecture.variants.oberwolfach` in the source file above, which may use definitions and notation from that file.
+
+```lean
+theorem alspach_conjecture.variants.oberwolfach :
+    ∀ (n : ℕ), Odd n → 3 ≤ n →
+      ∀ (F : SimpleGraph (Fin n)) [DecidableRel F.Adj], (∀ v, F.degree v = 2) →
+      IsEmpty (F ≃g oberwolfachException9) → IsEmpty (F ≃g oberwolfachException11) →
+      ∃ D : Fin ((n - 1) / 2) → SimpleGraph (Fin n),
+        (∀ i, Nonempty (D i ≃g F)) ∧
+        ∀ u v, (completeGraph (Fin n)).Adj u v ↔ ∃! i, (D i).Adj u v
+```
+
+## Success test
+
+Prove the statement, or prove its negation. The proof must compile against the source file at commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53` with toolchain `leanprover/lean4:v4.33.1`, contain no `sorry`, and use no axioms beyond `propext`, `Classical.choice` and `Quot.sound`. `native_decide` is not allowed. Three verifiers, each on a different model, must each check it (see `docs/build-brief.md` §6).
+
+## Vetting checklist (to promote from `unvetted` to `open`)
+
+- [ ] Still open: no published solution found (record the search).
+- [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] No lab needed (always true for this kind).
