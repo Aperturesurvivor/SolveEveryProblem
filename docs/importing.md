@@ -26,6 +26,15 @@ python3 -I tools/import/curated_tsv.py .
 python3 -I tools/build_index.py .
 ```
 
+## What the formal-conjectures importer checks
+
+- The checkout is at the pinned commit and has no local changes or untracked files; otherwise it stops.
+- It deletes `problems/fc/` before writing, so nothing stale is left behind.
+- Each problem records the fully qualified declaration name, and its link points at the `theorem` line.
+- Declarations tagged `question value`, or whose statement uses an `answer` definition that is `sorry`, get `task: determine-value` and a success test that requires the answer to be written out in closed form. Without that rule the statement could be closed by defining the answer as the quantity itself.
+
+Vetting state that must survive a re-import is kept in `sources/vetting/status.tsv` and applied by both importers. Curated rows that were dropped are listed in `sources/curated/DROPPED.md`.
+
 ## Adding a source
 
 Check its licence first and record it in `THIRD_PARTY.md`. Import only what the licence permits; otherwise link to it. Pin the source version, and make the script refuse any other version.
