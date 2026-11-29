@@ -4,7 +4,9 @@
 
 `problems/fc/` holds statements and descriptions imported from [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) at commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, by `tools/import/formal_conjectures.py`.
 
-Copyright 2025 The Formal Conjectures Authors. Licensed under the Apache License, Version 2.0 (the same licence as this repo; see `LICENSE`). The statements and descriptions are copied unchanged; each problem file adds a header, a success test and a vetting checklist written for this repo, and links to the exact source line.
+Copyright 2025-2026 The Formal Conjectures Authors. Licensed under the Apache License, Version 2.0 (the same licence as this repo; see `LICENSE`). The Lean statements, and the descriptions outside the two collections below, are copied unchanged; each problem file adds a header, a success test and a vetting checklist written for this repo, and links to the exact source line.
+
+Two collections are copied only in part. In `problems/fc/oeis/` the source descriptions quote OEIS entries word for word, with their authors' bylines, and OEIS text is CC BY-SA 4.0 (share-alike), so only the Lean statement is copied and the description is linked. `problems/fc/wikipedia/` is handled the same way, because its descriptions may quote Wikipedia, which is also CC BY-SA 4.0.
 
 ## Curated lists
 
@@ -18,5 +20,6 @@ These have no licence that allows copying here, or one that is incompatible with
 |---|---|
 | Left to Solve (`lefttosolve2/open-math-agents`) | no licence file |
 | erdosproblems.com | no stated licence (many of its problems are already in formal-conjectures) |
-| OEIS | CC BY-SA 4.0, share-alike |
+| OEIS | CC BY-SA 4.0, share-alike (the formal-conjectures OEIS problems link to it; see above) |
+| Wikipedia | CC BY-SA 4.0, share-alike |
 | Open Problem Garden | licence to be checked |
