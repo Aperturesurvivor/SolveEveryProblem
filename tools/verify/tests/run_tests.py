@@ -141,5 +141,17 @@ run("matmul.py", [write("mmhalf.json", json.dumps(dict(dec, ring="Q", terms=half
 run("matmul.py", [write("mmf2.json", json.dumps(dict(dec, ring="F2")))], 0)
 run("matmul.py", [write("mmhalfz.json", json.dumps(dict(dec, terms=half)))], 2)
 
+# Second review: total work caps must stop big certificates fast, with exit 2.
+import time
+t0 = time.time()
+big = [list(t) for t in itertools.islice(itertools.product((0, 2, 4), repeat=9), 10000)]
+run("c7_independent.py", [write("c7slow.json", json.dumps({"factors": [{"k": 9, "set": big}] * 5}))], 2)
+ones = {"a": [[1] * 16] * 16, "b": [[1] * 16] * 16, "c": [[1] * 16] * 16}
+run("matmul.py", [write("mmdense.json", json.dumps({"m": 16, "n": 16, "p": 16, "ring": "Z", "terms": [ones, ones]}))], 2)
+run("snake.py", [write("closed.txt", "00\n01\n11\n10\n"), "2"], 1)
+if time.time() - t0 > 60:
+    fails += 1
+    print("FAIL caps took", round(time.time() - t0), "s")
+
 print("failures:", fails)
 sys.exit(1 if fails else 0)

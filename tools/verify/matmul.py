@@ -17,7 +17,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import report, malformed, run, load_json, json_int, json_list, parse_rat, Malformed  # noqa: E402
 
 NAME = "matmul"
-MAX_DIM, MAX_TERMS, MAX_WORK = 16, 20000, 50_000_000
+MAX_DIM, MAX_TERMS, MAX_WORK, MAX_KEYS = 16, 20000, 20_000_000, 2_000_000
 
 
 def entry(x, ring, what):
@@ -78,6 +78,8 @@ def main():
                 for (s, u), z in c:
                     key = (i, j, k, l, s, u)
                     acc[key] = acc.get(key, 0) + xy * z
+                    if len(acc) > MAX_KEYS:
+                        raise Malformed("decomposition touches too many tensor entries to check here")
     target = {(i, j, j, l, i, l) for i in range(m) for j in range(n) for l in range(p)}
     for key in sorted(set(acc) | target):
         v = acc.get(key, 0)
