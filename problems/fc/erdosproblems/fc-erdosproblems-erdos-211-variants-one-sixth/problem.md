@@ -1,33 +1,35 @@
 ---
 id: fc-erdosproblems-erdos-211-variants-one-sixth
-title: "Erdős Problem 211: erdos_211.variants.one_sixth"
+title: "Erdős Problem 211: Erdos211.erdos_211.variants.one_sixth"
 field: math
 subfield: "combinatorics; convex and discrete geometry"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/211.lean#L66
+citation: "FormalConjectures/ErdosProblems/211.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/211.lean#L67
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: erdos_211.variants.one_sixth
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Erdos211.erdos_211.variants.one_sixth
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Erdős Problem 211: erdos_211.variants.one_sixth
+# Erdős Problem 211: Erdos211.erdos_211.variants.one_sixth
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/211.lean#L66), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/211.lean#L67), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 Erdős speculates that there are at least $(1+o(1))kn/6$ determined lines [Er84].
 The asymptotic bound is uniform over $1 \leq k < n$.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `erdos_211.variants.one_sixth` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Erdos211.erdos_211.variants.one_sixth` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem erdos_211.variants.one_sixth :
@@ -45,4 +47,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

@@ -1,33 +1,35 @@
 ---
 id: fc-mathoverflow-mathoverflow-21003
-title: "Mathoverflow 21003"
+title: "Mathoverflow 21003: Mathoverflow21003.mathoverflow_21003"
 field: math
 subfield: "field theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Mathoverflow/21003.lean#L41
+citation: "FormalConjectures/Mathoverflow/21003.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Mathoverflow/21003.lean#L42
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: mathoverflow_21003
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Mathoverflow21003.mathoverflow_21003
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Mathoverflow 21003
+# Mathoverflow 21003: Mathoverflow21003.mathoverflow_21003
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Mathoverflow/21003.lean#L41), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Mathoverflow/21003.lean#L42), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 Is there any polynomial $f(x, y) \in \mathbb{Q}[x, y]$ such that
 $f : \mathbb{Q} \times \mathbb{Q} \rightarrow \mathbb{Q}$ is a bijection?
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `mathoverflow_21003` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Mathoverflow21003.mathoverflow_21003` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem mathoverflow_21003 :
@@ -42,4 +44,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

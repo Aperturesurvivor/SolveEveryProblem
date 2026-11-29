@@ -1,26 +1,28 @@
 ---
 id: fc-arxiv-maxwellconjecture-maxwell-conjecture-variants-polynomial-bound
-title: "The Maxwell conjecture: maxwell_conjecture.variants.polynomial_bound"
+title: "The Maxwell conjecture: Arxiv.«2607.27197».maxwell_conjecture.variants.polynomial_bound"
 field: math
 subfield: "potential theory; AMS 78"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L263
+citation: "FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L264
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: maxwell_conjecture.variants.polynomial_bound
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Arxiv.«2607.27197».maxwell_conjecture.variants.polynomial_bound
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# The Maxwell conjecture: maxwell_conjecture.variants.polynomial_bound
+# The Maxwell conjecture: Arxiv.«2607.27197».maxwell_conjecture.variants.polynomial_bound
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L263), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L264), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 Is the number of equilibria of $n$ point charges bounded by a polynomial in $n$?
 
@@ -35,7 +37,7 @@ Edelsbrunner–Fillmore–Oliveira — are all exponential in $n$.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `maxwell_conjecture.variants.polynomial_bound` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Arxiv.«2607.27197».maxwell_conjecture.variants.polynomial_bound` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem maxwell_conjecture.variants.polynomial_bound :
@@ -53,4 +55,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

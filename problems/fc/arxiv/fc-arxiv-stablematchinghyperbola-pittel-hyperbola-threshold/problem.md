@@ -1,26 +1,28 @@
 ---
 id: fc-arxiv-stablematchinghyperbola-pittel-hyperbola-threshold
-title: "Pittel's stable-matching hyperbola threshold conjecture"
+title: "Pittel's stable-matching hyperbola threshold conjecture: Arxiv.«2406.10319».pittel_hyperbola_threshold"
 field: math
 subfield: "combinatorics; probability"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L62
+citation: "FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L63
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: pittel_hyperbola_threshold
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Arxiv.«2406.10319».pittel_hyperbola_threshold
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Pittel's stable-matching hyperbola threshold conjecture
+# Pittel's stable-matching hyperbola threshold conjecture: Arxiv.«2406.10319».pittel_hyperbola_threshold
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L62), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean#L63), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 Pittel conjectures a threshold $p_*(n)$ for the rank pairs across stable matchings to trace
 out a hyperbola. For all sufficiently large $n$, it lies between $\frac{9}{4}(\log n)^2/n$ and $1$.
@@ -34,7 +36,7 @@ tolerance for each $\delta$.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `pittel_hyperbola_threshold` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Arxiv.«2406.10319».pittel_hyperbola_threshold` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem pittel_hyperbola_threshold :
@@ -58,4 +60,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

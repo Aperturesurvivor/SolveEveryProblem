@@ -1,38 +1,34 @@
 ---
 id: fc-wikipedia-landerparkinandselfridgeconjecture-lander-parkin-selfridge-variants-five-three
-title: "Lander, Parkin, and Selfridge Conjecture: lander_parkin_selfridge.variants.five_three"
+title: "Lander, Parkin, and Selfridge Conjecture: LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L56
+citation: "FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L57
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: lander_parkin_selfridge.variants.five_three
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Lander, Parkin, and Selfridge Conjecture: lander_parkin_selfridge.variants.five_three
+# Lander, Parkin, and Selfridge Conjecture: LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L56), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L57), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Special case of the Lander–Parkin–Selfridge conjecture: there is no solution in positive
-integers to
-$$x_1^5 + x_2^5 + x_3^5 = y^5.$$
-That is, for all $x_1, x_2, x_3, y \in \mathbb{N}$ with $x_1, x_2, x_3, y > 0$,
-$$x_1^5 + x_2^5 + x_3^5 \neq y^5.$$
-This corresponds to the case $k = 5$, $n = 3$, $m = 1$ of the general conjecture,
-where $n + m = 4 < 5 = k$ would be required to yield a counterexample.
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `lander_parkin_selfridge.variants.five_three` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem lander_parkin_selfridge.variants.five_three :
@@ -49,4 +45,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

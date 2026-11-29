@@ -1,32 +1,34 @@
 ---
 id: fc-oeis-228624-conjecture-1
-title: "Determinant of square/cube sum matrix"
+title: "Determinant of square/cube sum matrix: OeisA228624.conjecture_1"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/228624.lean#L70
+citation: "FormalConjectures/OEIS/228624.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/228624.lean#L71
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: conjecture_1
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: OeisA228624.conjecture_1
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Determinant of square/cube sum matrix
+# Determinant of square/cube sum matrix: OeisA228624.conjecture_1
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/228624.lean#L70), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/228624.lean#L71), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Conjecture: $a(n)$ is nonzero for any $n > 21$.
+Not copied: the description in the source quotes OEIS, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, or at [OEIS](https://oeis.org/A228624).
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `conjecture_1` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `OeisA228624.conjecture_1` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem conjecture_1 (n : ℕ) (hn : n > 21) : a n ≠ 0
@@ -40,4 +42,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

@@ -1,37 +1,34 @@
 ---
 id: fc-wikipedia-lonelyrunnerconjecture-lonely-runner-conjecture
-title: "Lonely runner conjecture"
+title: "Lonely runner conjecture: LonelyRunnerConjecture.lonely_runner_conjecture"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L38
+citation: "FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L39
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: lonely_runner_conjecture
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: LonelyRunnerConjecture.lonely_runner_conjecture
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Lonely runner conjecture
+# Lonely runner conjecture: LonelyRunnerConjecture.lonely_runner_conjecture
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L38), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L39), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Consider $n$ runners on a circular track of unit length. At the initial time
-$t = 0$, all runners are at the same position and start to run; the runners'
-speeds are constant, all distinct, and may be negative. A runner is said to be
-lonely at time $t$ if they are at a distance (measured along the circle) of at
-least $\frac 1 n$ from every other runner. The lonely runner conjecture states that each
-runner is lonely at some time, no matter the choice of speeds.
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `lonely_runner_conjecture` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `LonelyRunnerConjecture.lonely_runner_conjecture` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem lonely_runner_conjecture (n : ℕ)
@@ -51,4 +48,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

@@ -1,36 +1,34 @@
 ---
 id: fc-oeis-105751-conjecture-variants-moll-p-mod-4-eq-1
-title: "Imaginary part of $\\prod_{k=0}^n (1 + k \\cdot i)$, $i = \\sqrt{-1}$: conjecture.variants.moll_p_mod_4_eq_1"
+title: "Imaginary part of $\\prod_{k=0}^n (1 + k \\cdot i)$, $i = \\sqrt{-1}$: OeisA105751.conjecture.variants.moll_p_mod_4_eq_1"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/105751.lean#L95
+citation: "FormalConjectures/OEIS/105751.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/105751.lean#L96
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: conjecture.variants.moll_p_mod_4_eq_1
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: OeisA105751.conjecture.variants.moll_p_mod_4_eq_1
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)"
 ---
 
-# Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$: conjecture.variants.moll_p_mod_4_eq_1
+# Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$: OeisA105751.conjecture.variants.moll_p_mod_4_eq_1
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/105751.lean#L95), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/105751.lean#L96), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Moll's conjecture 5.5 extends to this sequence and takes the form:
-(ii) for the other primes of type $2$, the p-adic valuation
-$\nu_p(a(n)) \sim n/(p - 1)$ as $n \rightarrow \infty$.
-
-(Type 2 primes consists of primes p == 1 (mod 4))
+Not copied: the description in the source quotes OEIS, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, or at [OEIS](https://oeis.org/A105751).
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `conjecture.variants.moll_p_mod_4_eq_1` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `OeisA105751.conjecture.variants.moll_p_mod_4_eq_1` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem conjecture.variants.moll_p_mod_4_eq_1 {p : ℕ} (hp : p.Prime) (h_mod : p % 4 = 1) :
@@ -45,4 +43,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

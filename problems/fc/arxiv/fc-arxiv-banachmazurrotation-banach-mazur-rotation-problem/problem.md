@@ -1,26 +1,28 @@
 ---
 id: fc-arxiv-banachmazurrotation-banach-mazur-rotation-problem
-title: "Banach-Mazur Rotation Problem"
+title: "Banach-Mazur Rotation Problem: Arxiv.«math.0110202».banach_mazur_rotation_problem"
 field: math
 subfield: "functional analysis"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean#L89
+citation: "FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean#L90
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: banach_mazur_rotation_problem
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Arxiv.«math.0110202».banach_mazur_rotation_problem
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Banach-Mazur Rotation Problem
+# Banach-Mazur Rotation Problem: Arxiv.«math.0110202».banach_mazur_rotation_problem
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean#L89), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean#L90), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 The Banach--Mazur rotation problem asks whether every separable Banach space whose group of linear
 isometric equivalences acts transitively on the unit sphere is linearly isometric to a Hilbert
@@ -28,7 +30,7 @@ space.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `banach_mazur_rotation_problem` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Arxiv.«math.0110202».banach_mazur_rotation_problem` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem banach_mazur_rotation_problem :
@@ -46,4 +48,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

@@ -11,7 +11,10 @@ PINNED_COMMIT; the script refuses anything else, so a re-run is reproducible.
 Licence: formal-conjectures is Apache-2.0. Statements and docstrings are copied unchanged
 with attribution; see THIRD_PARTY.md.
 """
-import pathlib, re, subprocess, sys
+import pathlib, re, shutil, subprocess, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import vetting  # noqa: E402
 
 PINNED_COMMIT = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
 TOOLCHAIN = "leanprover/lean4:v4.33.1"
@@ -41,6 +44,24 @@ DOC = re.compile(r"/--(?P<doc>.*?)-/", re.S)
 MODDOC = re.compile(r"/-!(?P<doc>.*?)-/", re.S)
 
 
+def _oeis(path):
+    num = re.sub(r"\D", "", path.stem)
+    link = f"https://oeis.org/A{int(num):06d}" if num else "https://oeis.org/"
+    return (f"Not copied: the description in the source quotes OEIS, whose text is CC BY-SA 4.0 (share-alike). "
+            f"Read it in the source file linked above, or at [OEIS]({link}).",
+            "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (OEIS, CC BY-SA 4.0)")
+
+
+def _wikipedia(path):
+    return ("Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). "
+            "Read it in the source file linked above, which also names the Wikipedia article.",
+            "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)")
+
+
+# Collections whose descriptions quote share-alike sources: copy the Lean statement, link the text.
+COPY_LIMITED = {"oeis": _oeis, "wikipedia": _wikipedia}
+
+
 def slug(s):
     s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
     return s[:90].strip("-")
@@ -50,7 +71,43 @@ def yaml_str(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
+NS = re.compile(r"^[ \t]*(?:(?P<ns>namespace)[ \t]+(?P<nsname>[^\s]+)|(?P<sec>(?:noncomputable[ \t]+)?section)\b[ \t]*(?P<secname>[^\s]*)|(?P<end>end)\b[ \t]*(?P<endname>[^\s]*))[ \t]*$", re.M)
+ANSWER_DEF = re.compile(r"^[ \t]*(?:noncomputable[ \t]+|private[ \t]+|protected[ \t]+)*(?:def|abbrev|opaque)[ \t]+(?P<name>[^\s:(]*answer[^\s:(]*)[^\n]*?:=\s*(?:by\s+)?sorry[ \t]*$", re.M)
+VALUE_TEST = (
+    "Determine the value. Replace the `sorry` in the answer definition{defs} with an explicit value, and prove "
+    "the statement with that definition. The value must be written out: a numeral, `some`/`none` of one, a rational "
+    "or other explicit literal, or a formula built from these with ordinary arithmetic and standard named functions. "
+    "It must not mention the set, function or predicate that the statement describes, and must not use `sSup`, `sInf`, "
+    "`iSup`, `iInf`, `Classical.choose`, `Classical.epsilon`, `Nat.find` or a search run by `decide`. A value that is "
+    "not a numeral counts only if all three verifiers agree that it is in closed form. Without this rule the statement "
+    "could be closed by defining the answer as the quantity itself."
+)
+
+
+def namespace_at(text, pos):
+    """Fully qualified namespace in force at pos (Lean `namespace`/`section`/`end`)."""
+    stack = []
+    for m in NS.finditer(text, 0, pos):
+        if m.group("ns"):
+            stack.append(m.group("nsname"))
+        elif m.group("sec"):
+            stack.append(None)
+        elif stack:
+            stack.pop()
+    return ".".join(x for x in stack if x)
+
+
+def qualify(ns, name):
+    if name.startswith("_root_."):
+        return name[len("_root_."):]
+    return f"{ns}.{name}" if ns else name
+
+
 def parse_file(text):
+    answer_defs = {}
+    for a in ANSWER_DEF.finditer(text):
+        full = qualify(namespace_at(text, a.start()), a.group("name"))
+        answer_defs[a.group("name")] = full
     mod = MODDOC.search(text)
     moddoc = mod.group("doc").strip() if mod else ""
     title = ""
@@ -73,19 +130,35 @@ def parse_file(text):
         ams = [a.split()[1:] for a in attrs if a.startswith("AMS")]
         ams = [c for codes in ams for c in codes]
         stmt = d.group("stmt").strip()
+        ns = namespace_at(text, d.start("kw"))
+        # answer defs the statement refers to, by short or qualified name
+        used = sorted({full for short, full in answer_defs.items()
+                       if re.search(r"(?<![\w.'])" + re.escape(short) + r"(?![\w'])", stmt)
+                       or re.search(r"(?<![\w.'])" + re.escape(full) + r"(?![\w'])", stmt)})
+        value = "question value" in m.group("attrs") or "answer(" in stmt or bool(used)
         out.append({
-            "name": d.group("name"), "kw": d.group("kw"), "stmt": stmt, "doc": doc,
-            "title": title, "moddoc": moddoc, "ams": ams,
-            "answer": "answer(" in stmt, "line": text.count("\n", 0, d.start()) + 1,
+            "name": d.group("name"), "full": qualify(ns, d.group("name")), "kw": d.group("kw"),
+            "stmt": stmt, "doc": doc, "title": title, "moddoc": moddoc, "ams": ams,
+            "value": value, "answer_defs": used,
+            "line": text.count("\n", 0, d.start("kw")) + 1,
         })
     return out
 
 
 def main(fc, root):
     fc, root = pathlib.Path(fc), pathlib.Path(root)
+    global VETTING
+    VETTING = vetting.load(root)
     commit = subprocess.run(["git", "-C", str(fc), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     if commit != PINNED_COMMIT:
         sys.exit(f"checkout is at {commit}, expected {PINNED_COMMIT}")
+    dirty = subprocess.run(["git", "-C", str(fc), "status", "--porcelain", "--untracked-files=all"],
+                           capture_output=True, text=True)
+    if dirty.returncode != 0 or dirty.stdout.strip():
+        sys.exit("checkout has local changes or untracked files; use a clean checkout of the pin")
+    out_dir = root / "problems" / "fc"
+    if out_dir.exists():
+        shutil.rmtree(out_dir)  # so problems dropped upstream or by a fix do not linger
     rows, unparsed, seen = [], [], set()
     for path in sorted((fc / "FormalConjectures").rglob("*.lean")):
         rel = path.relative_to(fc).as_posix()
@@ -103,43 +176,53 @@ def main(fc, root):
                 sys.exit(f"duplicate id {pid}")
             seen.add(pid)
             subfield = "; ".join(AMS.get(c, "AMS " + c) for c in e["ams"]) or "unclassified"
-            title = e["title"] or e["name"]
-            if e["name"].count(".") or not e["title"]:
-                title = f"{title}: {e['name']}"
+            title = f"{e['title']}: {e['full']}" if e["title"] else e["full"]
             url = SOURCE_URL.format(commit=commit, path=rel) + f"#L{e['line']}"
             d = root / "problems" / "fc" / slug(collection) / pid
             d.mkdir(parents=True, exist_ok=True)
-            task = ("Determine the answer: replace `answer(sorry)` with a closed-form answer and prove the statement."
-                    if e["answer"] else "Prove the statement, or prove its negation.")
+            if e["value"]:
+                defs = "".join(f" `{x}`" for x in e["answer_defs"])
+                task = VALUE_TEST.format(defs=defs if defs else "")
+            else:
+                task = "Prove the statement, or prove its negation."
+            coll = slug(collection)
+            if coll in COPY_LIMITED:
+                note, licence = COPY_LIMITED[coll](path)
+                description = note
+            else:
+                licence = "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
+                description = e["doc"] or "(The source gives no description for this declaration.)"
             body = f"""---
 id: {pid}
 title: {yaml_str(title)}
 field: math
 subfield: {yaml_str(subfield)}
 kind: proof
+task: {"determine-value" if e["value"] else "prove-or-disprove"}
 checker: "Lean 4 + Mathlib at the formal-conjectures pin ({TOOLCHAIN})"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
+citation: {yaml_str(rel)}
 source_url: {url}
 source_commit: {commit}
-declaration: {e['name']}
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: {e['full']}
+license: {yaml_str(licence)}
 ---
 
 # {title}
 
 Imported from [formal-conjectures]({url}), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-{e['doc'] or '(The source gives no description for this declaration.)'}
+{description}
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `{e['name']}` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `{e['full']}` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 {e['kw']} {e['name']} {e['stmt']}
@@ -153,13 +236,14 @@ The authoritative statement is the declaration `{e['name']}` in the source file 
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).
 """
+            body = vetting.apply(body, pid, VETTING)
             (d / "problem.md").write_text(body, encoding="utf-8")
             rows.append({"id": pid, "path": (d / "problem.md").relative_to(root).as_posix(), "field": "math",
                          "subfield": subfield, "title": title, "kind": "proof", "checker": "Lean 4",
-                         "status": "unvetted", "difficulty": "", "agent_progress": "",
-                         "source": "formal-conjectures", "license": "Apache-2.0"})
+                         "status": "unvetted", "source": "formal-conjectures"})
     print(f"imported {len(rows)} declarations; unparsed {len(unparsed)}", file=sys.stderr)
     for u in unparsed:
         print("UNPARSED", u, file=sys.stderr)

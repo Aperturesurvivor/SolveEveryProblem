@@ -1,38 +1,34 @@
 ---
 id: fc-wikipedia-catalan-lebesgue-nagell
-title: "Catalan's conjecture and related Diophantine equations"
+title: "Catalan's conjecture and related Diophantine equations: LebesgueNagell.lebesgue_nagell"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Catalan.lean#L69
+citation: "FormalConjectures/Wikipedia/Catalan.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Catalan.lean#L70
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: lebesgue_nagell
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: LebesgueNagell.lebesgue_nagell
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Catalan's conjecture and related Diophantine equations
+# Catalan's conjecture and related Diophantine equations: LebesgueNagell.lebesgue_nagell
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Catalan.lean#L69), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Catalan.lean#L70), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-**Lebesgue-Nagell Equation Conjecture**
-
-For any odd prime $p$, the only integer solutions $(x, y)$ to the equation $x^2 - 2 = y^p$
-are $(x, y) = (\pm 1, -1)$.
-
-*Reference:* Ethan Katz and Kyle Pratt, "On the Lebesgue-Nagell equation $x^2 - 2 = y^p$",
-[arXiv:2507.12397](https://arxiv.org/abs/2507.12397)
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `lebesgue_nagell` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `LebesgueNagell.lebesgue_nagell` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem lebesgue_nagell (p : ℕ) (hp : p.Prime) (hodd : Odd p) (x y : ℤ) :
@@ -47,4 +43,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

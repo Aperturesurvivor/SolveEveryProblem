@@ -1,26 +1,28 @@
 ---
 id: fc-erdosproblems-erdos-890-parts-a
-title: "Erdős Problem 890: erdos_890.parts.a"
+title: "Erdős Problem 890: Erdos890.erdos_890.parts.a"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/890.lean#L48
+citation: "FormalConjectures/ErdosProblems/890.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/890.lean#L49
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: erdos_890.parts.a
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Erdos890.erdos_890.parts.a
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Erdős Problem 890: erdos_890.parts.a
+# Erdős Problem 890: Erdos890.erdos_890.parts.a
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/890.lean#L48), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/890.lean#L49), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 If $\omega_k(n)$ counts the number of distinct prime factors of $n$ which are $>k$, then is it true
 that, for every $k\geq 1$,
@@ -28,7 +30,7 @@ $$\liminf_{n\to \infty}\sum_{0\leq i < k}\omega_k(n+i)\leq k?$$
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `erdos_890.parts.a` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Erdos890.erdos_890.parts.a` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem erdos_890.parts.a :
@@ -43,4 +45,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

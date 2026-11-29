@@ -1,35 +1,34 @@
 ---
 id: fc-wikipedia-ellipticdivisibilitysequence-einsiedler-everest-ward-finite-primes
-title: "Prime values and primitive divisors in elliptic divisibility sequences"
+title: "Prime values and primitive divisors in elliptic divisibility sequences: EllipticDivisibilitySequence.einsiedler_everest_ward_finite_primes"
 field: math
 subfield: "number theory; algebraic geometry"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean#L112
+citation: "FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean#L113
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: einsiedler_everest_ward_finite_primes
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: EllipticDivisibilitySequence.einsiedler_everest_ward_finite_primes
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Prime values and primitive divisors in elliptic divisibility sequences
+# Prime values and primitive divisors in elliptic divisibility sequences: EllipticDivisibilitySequence.einsiedler_everest_ward_finite_primes
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean#L112), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean#L113), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Einsiedler–Everest–Ward Conjecture (2001): every non-periodic (`∀ n ≠ 0, W n ≠ 0`) normalized
-nonsingular elliptic divisibility sequence takes prime values $|W_n|$ at finitely many indices
-$n \ge 1$. (Einsiedler–Everest–Ward, eq. (10), p. 5 also study sequences obtained by dividing out
-bad-reduction factors, which need not satisfy the elliptic divisibility recurrence.)
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `einsiedler_everest_ward_finite_primes` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `EllipticDivisibilitySequence.einsiedler_everest_ward_finite_primes` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem einsiedler_everest_ward_finite_primes :
@@ -47,4 +46,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

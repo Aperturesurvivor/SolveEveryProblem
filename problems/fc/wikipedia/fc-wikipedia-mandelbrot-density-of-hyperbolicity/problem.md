@@ -1,33 +1,34 @@
 ---
 id: fc-wikipedia-mandelbrot-density-of-hyperbolicity
-title: "Conjectures about the Mandelbrot and Multibrot sets"
+title: "Conjectures about the Mandelbrot and Multibrot sets: Mandelbrot.density_of_hyperbolicity"
 field: math
 subfield: "dynamical systems"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L146
+citation: "FormalConjectures/Wikipedia/Mandelbrot.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L147
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: density_of_hyperbolicity
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Mandelbrot.density_of_hyperbolicity
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Conjectures about the Mandelbrot and Multibrot sets
+# Conjectures about the Mandelbrot and Multibrot sets: Mandelbrot.density_of_hyperbolicity
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L146), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L147), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-The density of hyperbolicity conjecture, stating that the set of all parameters `c` for which
-`fun z ↦ z ^ 2 + c` has an attracting cycle is dense in the Mandelbrot set.
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `density_of_hyperbolicity` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Mandelbrot.density_of_hyperbolicity` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem density_of_hyperbolicity :
@@ -42,4 +43,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

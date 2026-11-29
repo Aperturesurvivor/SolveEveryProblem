@@ -1,32 +1,34 @@
 ---
 id: fc-wikipedia-squarefree-mersenne-of-prime
-title: "Conjectures about Mersenne primes"
+title: "Conjectures about Mersenne primes: Mersenne.squarefree_mersenne_of_prime"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mersenne.lean#L179
+citation: "FormalConjectures/Wikipedia/Mersenne.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mersenne.lean#L180
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: squarefree_mersenne_of_prime
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Mersenne.squarefree_mersenne_of_prime
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Conjectures about Mersenne primes
+# Conjectures about Mersenne primes: Mersenne.squarefree_mersenne_of_prime
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mersenne.lean#L179), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mersenne.lean#L180), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Is $M_p = 2^p - 1$ squarefree for every prime $p$?
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `squarefree_mersenne_of_prime` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Mersenne.squarefree_mersenne_of_prime` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem squarefree_mersenne_of_prime :
@@ -41,4 +43,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

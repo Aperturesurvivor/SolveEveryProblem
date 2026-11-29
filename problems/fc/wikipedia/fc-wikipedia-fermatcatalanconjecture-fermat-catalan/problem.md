@@ -1,35 +1,34 @@
 ---
 id: fc-wikipedia-fermatcatalanconjecture-fermat-catalan
-title: "Fermat-Catalan conjecture"
+title: "Fermat-Catalan conjecture: FermatCatalanConjecture.fermat_catalan"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean#L58
+citation: "FormalConjectures/Wikipedia/FermatCatalanConjecture.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean#L59
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: fermat_catalan
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: FermatCatalanConjecture.fermat_catalan
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Fermat-Catalan conjecture
+# Fermat-Catalan conjecture: FermatCatalanConjecture.fermat_catalan
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean#L58), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean#L59), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-The **Fermat–Catalan conjecture** states that the equation
-$a^m + b^n = c^k$ has only finitely many solutions $(a,b,c,m,n,k)$ with distinct triplets of values
-$(a^m, b^n, c^k)$ where $a, b, c$ are positive coprime integers and $m, n, k$ are positive integers satisfying
-$\frac 1 m + \frac 1 n + \frac 1 k < 1$.
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `fermat_catalan` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `FermatCatalanConjecture.fermat_catalan` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem fermat_catalan : fermatCatalanConjecture
@@ -43,4 +42,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

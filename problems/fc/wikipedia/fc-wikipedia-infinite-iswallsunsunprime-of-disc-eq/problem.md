@@ -1,47 +1,34 @@
 ---
 id: fc-wikipedia-infinite-iswallsunsunprime-of-disc-eq
-title: "Infinitude of Wall–Sun–Sun primes"
+title: "Infinitude of Wall–Sun–Sun primes: WallSunSun.infinite_isWallSunSunPrime_of_disc_eq"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WallSunSun.lean#L213
+citation: "FormalConjectures/Wikipedia/WallSunSun.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WallSunSun.lean#L214
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: infinite_isWallSunSunPrime_of_disc_eq
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: WallSunSun.infinite_isWallSunSunPrime_of_disc_eq
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Infinitude of Wall–Sun–Sun primes
+# Infinitude of Wall–Sun–Sun primes: WallSunSun.infinite_isWallSunSunPrime_of_disc_eq
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WallSunSun.lean#L213), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WallSunSun.lean#L214), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Let $K$ be a real quadratic field of discriminant $D$ and let $\varepsilon$ be a fundamental unit
-of $K$. Following [EJ10, Remark 2.2.8], an odd prime $p \nmid D$ is a Wall–Sun–Sun prime for $K$
-if, in $\mathcal{O}_K$, $\varepsilon^{p-1} \equiv 1 \pmod{p^2}$ when
-$\left(\tfrac{D}{p}\right) = 1$, and $\varepsilon^{2p+2} \equiv 1 \pmod{p^2}$ when
-$\left(\tfrac{D}{p}\right) = -1$. Both exponents are even, so the condition does not depend on the
-choice of $\varepsilon$, and it is equivalent to asking the same congruence for every unit of $K$.
-For $K = \mathbb{Q}(\sqrt{5})$ and $\varepsilon = \frac{1 + \sqrt{5}}{2}$ these are the classical
-Wall–Sun–Sun primes other than $2$ and $5$ [EJ10, Proposition 2.2.6].
-
-It is conjectured that for every fundamental discriminant $D \neq 1$ there are infinitely many
-Wall–Sun–Sun primes with discriminant $D$ (Wikipedia; [EJ10, §4.1] gives the heuristic for
-$\mathbb{Q}(\sqrt{5})$). It is stated here for $D > 0$ only. Wikipedia's sentence also covers
-$D < 0$, but [EJ10] gives the definition above only for real quadratic fields, and its literal
-extension to imaginary quadratic fields is degenerate: there every unit is a root of unity of
-order dividing $4$ or $6$, and that order divides the relevant exponent $p - 1$ or $2p + 2$ for
-every odd prime $p \nmid D$.
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `infinite_isWallSunSunPrime_of_disc_eq` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `WallSunSun.infinite_isWallSunSunPrime_of_disc_eq` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem infinite_isWallSunSunPrime_of_disc_eq {K : Type*} [Field K] [NumberField K]
@@ -58,4 +45,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

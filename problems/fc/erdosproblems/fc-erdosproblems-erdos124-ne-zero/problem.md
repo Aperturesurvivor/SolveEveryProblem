@@ -1,26 +1,28 @@
 ---
 id: fc-erdosproblems-erdos124-ne-zero
-title: "Erdős Problem 124: erdos124.ne_zero"
+title: "Erdős Problem 124: Erdos124.erdos124.ne_zero"
 field: math
 subfield: "number theory"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/124.lean#L61
+citation: "FormalConjectures/ErdosProblems/124.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/124.lean#L62
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: erdos124.ne_zero
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Erdos124.erdos124.ne_zero
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Erdős Problem 124: erdos124.ne_zero
+# Erdős Problem 124: Erdos124.erdos124.ne_zero
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/124.lean#L61), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/124.lean#L62), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 Let $k \ne 0$ and $3\leq d_1 < d_2 < \cdots < d_r$ be integers of gcd equal to $1$ such that
 $$\sum_{1 \le i \le r}\frac 1{d_i - 1} \ge 1.$$
@@ -32,7 +34,7 @@ Conjectured by Burr, Erdős, Graham, and Li [BEGL96]
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `erdos124.ne_zero` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Erdos124.erdos124.ne_zero` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 lemma erdos124.ne_zero :
@@ -48,4 +50,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

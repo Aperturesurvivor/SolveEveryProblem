@@ -1,26 +1,28 @@
 ---
 id: fc-greensopenproblems-green-40-variants-all-n
-title: "Ben Green's Open Problem 40: green_40.variants.all_n"
+title: "Ben Green's Open Problem 40: Green40.green_40.variants.all_n"
 field: math
 subfield: "combinatorics; information and communication"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/40.lean#L160
+citation: "FormalConjectures/GreensOpenProblems/40.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/40.lean#L161
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: green_40.variants.all_n
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: Green40.green_40.variants.all_n
+license: "Apache-2.0 (statement and description copied unchanged; Copyright 2025-2026 The Formal Conjectures Authors)"
 ---
 
-# Ben Green's Open Problem 40: green_40.variants.all_n
+# Ben Green's Open Problem 40: Green40.green_40.variants.all_n
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/40.lean#L160), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/40.lean#L161), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
 Does $f_{\text{all}}(r) \to \infty$? [Gr24]
 
@@ -30,7 +32,7 @@ that `f_all r = ⊤` for all large `r` rather than that `f_all r → ∞`.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `green_40.variants.all_n` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `Green40.green_40.variants.all_n` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem green_40.variants.all_n : Tendsto f_all atTop (𝓝 ⊤)
@@ -44,4 +46,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).

@@ -1,35 +1,34 @@
 ---
 id: fc-wikipedia-minimalprime-base-seventeen-f19-family-minimal-prime-question
-title: "Minimal primes in radix bases"
+title: "Minimal primes in radix bases: MinimalPrime.base_seventeen_f19_family_minimal_prime_question"
 field: math
 subfield: "number theory; computer science"
 kind: proof
+task: prove-or-disprove
 checker: "Lean 4 + Mathlib at the formal-conjectures pin (leanprover/lean4:v4.33.1)"
 status: unvetted
 review: pending
 difficulty: unrated
 agent_progress: unrated
 source: google-deepmind/formal-conjectures
-source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/MinimalPrime.lean#L144
+citation: "FormalConjectures/Wikipedia/MinimalPrime.lean"
+source_url: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/MinimalPrime.lean#L145
 source_commit: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
-declaration: base_seventeen_f19_family_minimal_prime_question
-license: Apache-2.0 (statement and description copied unchanged; Copyright The Formal Conjectures Authors)
+declaration: MinimalPrime.base_seventeen_f19_family_minimal_prime_question
+license: "Apache-2.0 (Lean statement only; Copyright 2025-2026 The Formal Conjectures Authors). Description not copied (may quote Wikipedia, CC BY-SA 4.0)"
 ---
 
-# Minimal primes in radix bases
+# Minimal primes in radix bases: MinimalPrime.base_seventeen_f19_family_minimal_prime_question
 
-Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/MinimalPrime.lean#L144), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
+Imported from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/MinimalPrime.lean#L145), where it is tagged `research open`. Not yet vetted here: it may since have been solved, and its formal statement has not been reviewed against its description on this board.
 
-## Description (from the source)
+## Description
 
-Unresolved base-$17$ candidate family $\mathrm{F}1\{9\}$: does there exist $k \in \mathbb{N}$
-such that the integer with base-$17$ digits $15, 1, \underbrace{9, \dots, 9}_{k}$ (namely
-$15 \cdot 17^{k + 1} + 17^k + \sum_{i < k} 9 \cdot 17^i$) satisfies
-`IsMinimalPrimeInBase 17`?
+Not copied: the description in the source may quote Wikipedia, whose text is CC BY-SA 4.0 (share-alike). Read it in the source file linked above, which also names the Wikipedia article.
 
 ## Formal statement (from the source)
 
-The authoritative statement is the declaration `base_seventeen_f19_family_minimal_prime_question` in the source file above, which may use definitions and notation from that file.
+The authoritative statement is the declaration `MinimalPrime.base_seventeen_f19_family_minimal_prime_question` in the source file above, which may use definitions and notation from that file.
 
 ```lean
 theorem base_seventeen_f19_family_minimal_prime_question :
@@ -45,4 +44,5 @@ Prove the statement, or prove its negation. The proof must compile against the s
 
 - [ ] Still open: no published solution found (record the search).
 - [ ] The formal statement says what the description says (meaning review, three reviewers on different models).
+- [ ] The success test cannot be met trivially (for a value question, the answer rule above holds).
 - [ ] No lab needed (always true for this kind).
