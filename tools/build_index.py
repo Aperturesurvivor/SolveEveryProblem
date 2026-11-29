@@ -9,7 +9,7 @@ by field, kind, status, difficulty and agent_progress.
 import csv, pathlib, re, sys
 
 COLS = ["id", "field", "subfield", "kind", "status", "difficulty", "agent_progress",
-        "title", "checker", "source", "license", "path"]
+        "title", "checker", "source", "citation", "license", "path"]
 
 
 def front_matter(text):
