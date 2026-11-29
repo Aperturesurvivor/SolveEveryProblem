@@ -7,7 +7,7 @@ Input: one vertex per line, as an n-character 0/1 string (most significant bit f
 1 <= n <= 30. Valid if consecutive vertices differ in exactly one bit, all vertices are
 distinct, and no two non-consecutive vertices are adjacent. The reported length is the number
 of edges (vertices minus one), the convention used by the snake-in-the-box record tables.
-A path whose ends are adjacent is still a snake (an induced path), not a coil.
+Ends that are adjacent count as a chord, so such a path is rejected (an induced path cannot close up; a coil is a different problem).
 """
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))

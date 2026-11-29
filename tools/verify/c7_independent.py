@@ -5,7 +5,7 @@ Usage: python3 -I tools/verify/c7_independent.py <certificate.json>
 
 Certificate JSON: {"factors": [{"k": k, "set": [[x1, ..., xk], ...]}, ...]} with JSON integer
 entries 0..6, 1 to 1000 factors, 1 <= k <= 20 and a non-empty set of at most 200000 tuples per
-factor. Each factor must be an independent set in C7^k (strong product): two distinct tuples
+factor, and a total checking budget. Each factor must be an independent set in C7^k (strong product): two distinct tuples
 are adjacent when every coordinate differs by 0 or +-1 mod 7. The product of independent sets
 is independent in the product power, so the certificate shows alpha(C7^K) >= M with K the sum
 of the k and M the product of the set sizes, and Theta(C7) >= M^(1/K). The verifier reports K,
@@ -19,29 +19,31 @@ from common import report, malformed, run, load_json, json_int, json_list, Malfo
 NAME = "c7_independent"
 SHIFTS = (-1, 0, 1)
 MAX_FACTORS, MAX_K, MAX_SET = 1000, 20, 200_000
-MAX_WORK = 50_000_000
+MAX_WORK = 20_000_000  # total over all factors, about 30 s
 
 
-def independent(k, pts):
+def independent(k, pts, budget):
+    """Returns (reason or None, work used). Raises Malformed when the work would pass budget."""
     s = set(pts)
     if len(s) != len(pts):
-        return "a tuple is repeated"
+        return "a tuple is repeated", 0
     pair_work = len(pts) * (len(pts) - 1) // 2
     nbr_work = len(pts) * 3 ** k
-    if min(pair_work, nbr_work) > MAX_WORK:
-        raise Malformed(f"a factor with k = {k} and {len(pts)} tuples is too large to check here")
+    work = min(pair_work, nbr_work)
+    if work > budget:
+        raise Malformed(f"the certificate is too large to check here (work budget {MAX_WORK})")
     if pair_work <= nbr_work:
         for x, y in itertools.combinations(pts, 2):
             if all((a - b) % 7 in (0, 1, 6) for a, b in zip(x, y)):
-                return f"{list(x)} and {list(y)} are adjacent"
+                return f"{list(x)} and {list(y)} are adjacent", work
     else:
         for x in pts:
             for d in itertools.product(SHIFTS, repeat=k):
                 if any(d):
                     y = tuple((a + b) % 7 for a, b in zip(x, d))
                     if y in s:
-                        return f"{list(x)} and {list(y)} are adjacent"
-    return None
+                        return f"{list(x)} and {list(y)} are adjacent", work
+    return None, work
 
 
 def main():
@@ -74,9 +76,10 @@ def main():
                 raise Malformed(f"factor {idx}: entries must be 0..6")
             pts.append(t)
         factors.append((k, pts))
-    K, M = 0, 1
+    K, M, budget = 0, 1, MAX_WORK
     for idx, (k, pts) in enumerate(factors):
-        why = independent(k, pts)
+        why, used = independent(k, pts, budget)
+        budget -= used
         if why:
             report(NAME, path, False, reason=f"factor {idx}: {why}")
         K += k
