@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Radziszowski, Small Ramsey Numbers, DS1 rev. 18 (Apr 2026); Angeltveit-McKay 2024 (upper 46)"
+source: curated
+citation: "Radziszowski, Small Ramsey Numbers, DS1 rev. 18 (Apr 2026); Angeltveit-McKay 2024 (upper 46)"
 source_url: https://cs.rit.edu/~spr/ElJC/ejcram18.pdf
+source_urls: "https://cs.rit.edu/~spr/ElJC/ejcram18.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

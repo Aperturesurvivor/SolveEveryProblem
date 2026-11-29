@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Polaris Hub dataset biogen/adme-fang-v1 (CC-BY-4.0, 3,521 datapoints, six in vitro ADME endpoints) and its associated benchmarks adme-fang-solu-reg-v1, adme-fang-rppb-reg-v1, adme-fang-hppb-reg-v1"
+source: curated
+citation: "Polaris Hub dataset biogen/adme-fang-v1 (CC-BY-4.0, 3,521 datapoints, six in vitro ADME endpoints) and its associated benchmarks adme-fang-solu-reg-v1, adme-fang-rppb-reg-v1, adme-fang-hppb-reg-v1"
 source_url: https://polaris-hub.vercel.app/datasets/biogen/adme-fang-v1
+source_urls: "https://polaris-hub.vercel.app/datasets/biogen/adme-fang-v1"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

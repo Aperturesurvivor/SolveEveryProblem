@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Chen-Zhu-Long, arXiv:2610.31362 (22 Oct 2026, S(6) >= 537); Heule 2017 (S(5)=160)"
+source: curated
+citation: "Chen-Zhu-Long, arXiv:2610.31362 (22 Oct 2026, S(6) >= 537); Heule 2017 (S(5)=160)"
 source_url: https://arxiv.org/pdf/2610.31362
+source_urls: "https://arxiv.org/pdf/2610.31362"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

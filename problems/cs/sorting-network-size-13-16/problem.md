@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Bert Dobbelaere, Smallest and fastest sorting networks (table)"
+source: curated
+citation: "Bert Dobbelaere, Smallest and fastest sorting networks (table)"
 source_url: https://bertdobbelaere.github.io/sorting_networks.html
+source_urls: "https://bertdobbelaere.github.io/sorting_networks.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

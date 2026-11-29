@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "F. Stober and A. Weiss, Lower Bounds for Sorting 16, 17, and 18 Elements (arXiv 2206.05597), Table 7"
+source: curated
+citation: "F. Stober and A. Weiss, Lower Bounds for Sorting 16, 17, and 18 Elements (arXiv 2206.05597), Table 7"
 source_url: https://arxiv.org/pdf/2206.05597
+source_urls: "https://arxiv.org/pdf/2206.05597"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

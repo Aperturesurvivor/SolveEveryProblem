@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Short Point Lists for CNFs and Stronger Constant-Depth Circuit Hardness (arXiv 2610.27127), citing Mishra-Santhanam ECCC TR26-260"
+source: curated
+citation: "Short Point Lists for CNFs and Stronger Constant-Depth Circuit Hardness (arXiv 2610.27127), citing Mishra-Santhanam ECCC TR26-260"
 source_url: https://arxiv.org/pdf/2610.27127
+source_urls: "https://arxiv.org/pdf/2610.27127"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Optimization Constants in Mathematics #9; Polak-Schrijver 2018; five 2026 improvements (Itty et al., Gao, Buys-Polak-Zuiddam, Tandon, Tang)"
+source: curated
+citation: "Optimization Constants in Mathematics #9; Polak-Schrijver 2018; five 2026 improvements (Itty et al., Gao, Buys-Polak-Zuiddam, Tandon, Tang)"
 source_url: https://teorth.github.io/optimizationproblems/constants/9a.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/9a.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

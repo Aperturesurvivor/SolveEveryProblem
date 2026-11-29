@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Kisielewicz, Kowalski, Szykula, Experiments with Synchronizing Automata (arXiv 1607.04025)"
+source: curated
+citation: "Kisielewicz, Kowalski, Szykula, Experiments with Synchronizing Automata (arXiv 1607.04025)"
 source_url: https://arxiv.org/pdf/1607.04025
+source_urls: "https://arxiv.org/pdf/1607.04025"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

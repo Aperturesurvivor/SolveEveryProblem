@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "Pan-UK Biobank multi-ancestry GWAS release (about 7,200 phenotypes, per-phenotype TSV and Hail MatrixTable, CC BY-4.0 per the AWS Open Data registry, s3://pan-ukb-us-east-1); ILAE 2023 epilepsy summary statistics at epigad.org"
+source: curated
+citation: "Pan-UK Biobank multi-ancestry GWAS release (about 7,200 phenotypes, per-phenotype TSV and Hail MatrixTable, CC BY-4.0 per the AWS Open Data registry, s3://pan-ukb-us-east-1); ILAE 2023 epilepsy summary statistics at epigad.org"
 source_url: https://registry.opendata.aws/broad-pan-ukb
+source_urls: "https://registry.opendata.aws/broad-pan-ukb"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Optimization Constants in Mathematics #30; Bevan-Brignall-Elvey Price-Pantone 2017/2019"
+source: curated
+citation: "Optimization Constants in Mathematics #30; Bevan-Brignall-Elvey Price-Pantone 2017/2019"
 source_url: https://teorth.github.io/optimizationproblems/constants/30a.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/30a.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Erdős Problems #242; Mihăilescu-Dubois 2025 (verified n <= 10^18); Elsholtz-Tao 2013"
+source: curated
+citation: "Erdős Problems #242; Mihăilescu-Dubois 2025 (verified n <= 10^18); Elsholtz-Tao 2013"
 source_url: https://www.erdosproblems.com/242
+source_urls: "https://www.erdosproblems.com/242"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

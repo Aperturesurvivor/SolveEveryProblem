@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Christensen and Tilford, 'David Gale's subset take-away game', arXiv math/0207185 (2002; Amer. Math. Monthly 1997); Nowakowski 2015 problem D2"
+source: curated
+citation: "Christensen and Tilford, 'David Gale's subset take-away game', arXiv math/0207185 (2002; Amer. Math. Monthly 1997); Nowakowski 2015 problem D2"
 source_url: https://arxiv.org/abs/math/0207185
+source_urls: "https://arxiv.org/abs/math/0207185"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

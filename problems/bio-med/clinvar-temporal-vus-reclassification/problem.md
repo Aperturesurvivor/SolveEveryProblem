@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "Explainable Machine Learning for Classification Tasks in Genomics, Universita di Padova MSc thesis (ClinVar 2018-12 vs 2025-09, matched by VariationID, temporal split on LastEvaluated); RENOVO retrospective evaluation, Journal of Translational Medicine (Jul 2024)"
+source: curated
+citation: "Explainable Machine Learning for Classification Tasks in Genomics, Universita di Padova MSc thesis (ClinVar 2018-12 vs 2025-09, matched by VariationID, temporal split on LastEvaluated); RENOVO retrospective evaluation, Journal of Translational Medicine (Jul 2024)"
 source_url: https://thesis.unipd.it/handle/20.500.12608/102085
+source_urls: "https://thesis.unipd.it/handle/20.500.12608/102085"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

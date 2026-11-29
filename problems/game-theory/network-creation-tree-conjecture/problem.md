@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Àlvarez and Messegué, 'On the Price of Anarchy for High-Price Links', arXiv 1909.09799 (2019)"
+source: curated
+citation: "Àlvarez and Messegué, 'On the Price of Anarchy for High-Price Links', arXiv 1909.09799 (2019)"
 source_url: https://arxiv.org/pdf/1909.09799
+source_urls: "https://arxiv.org/pdf/1909.09799"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 
@@ -42,7 +44,7 @@ Small-n equilibrium search is exhaustive computation; verification is exact.
 
 ## Notes
 
-A counterexample would settle the tree conjecture negatively for alpha in (n, 4n-13); a proof is much harder (agent_progress low for that branch).
+A counterexample would settle the tree conjecture negatively for alpha in (n, 4n-13); a proof is much harder (agent_progress low for that branch). Recheck before vetting: Dippel and Vetta (2022) may have proved the tree property for alpha > 3n-3, which would narrow the open range; not confirmed here because web search was unavailable.
 
 ## Vetting checklist (to promote from `unvetted` to `open`)
 

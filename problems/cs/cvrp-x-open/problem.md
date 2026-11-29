@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Uchoa et al., The XL Instances for the CVRP (arXiv 2601.11467); CVRP Challenge for Exact Methods"
-source_url: https://arxiv.org/html/2601.11467v1 ; https://galgos.inf.puc-rio.br/cvrplib/en/exactChallenge
+source: curated
+citation: "Uchoa et al., The XL Instances for the CVRP (arXiv 2601.11467); CVRP Challenge for Exact Methods"
+source_url: https://arxiv.org/html/2601.11467v1
+source_urls: "https://arxiv.org/html/2601.11467v1 ; https://galgos.inf.puc-rio.br/cvrplib/en/exactChallenge"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

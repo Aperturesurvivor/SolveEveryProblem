@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Paul, Panday, Boccuto & Alexov, CDKL5 Deficiency Disorder: Revealing the Molecular Mechanism of Pathogenic Variants, Int J Mol Sci 26(17):8399 (2025), CC BY: 156 missense variants (112 catalytic domain, 44 C-terminal) from ClinVar, 1000 Genomes and literature; 24 modelled CDKL5-partner complexes"
+source: curated
+citation: "Paul, Panday, Boccuto & Alexov, CDKL5 Deficiency Disorder: Revealing the Molecular Mechanism of Pathogenic Variants, Int J Mol Sci 26(17):8399 (2025), CC BY: 156 missense variants (112 catalytic domain, 44 C-terminal) from ClinVar, 1000 Genomes and literature; 24 modelled CDKL5-partner complexes"
 source_url: https://www.mdpi.com/1422-0067/26/17/8399
+source_urls: "https://www.mdpi.com/1422-0067/26/17/8399"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

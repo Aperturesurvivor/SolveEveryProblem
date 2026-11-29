@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Hayward group Hex page (University of Alberta), solving milestones; Hayward talk 'Solving 10x10 Hex'"
+source: curated
+citation: "Hayward group Hex page (University of Alberta), solving milestones; Hayward talk 'Solving 10x10 Hex'"
 source_url: https://sites.ualberta.ca/~hayward/hex/
+source_urls: "https://sites.ualberta.ca/~hayward/hex/"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

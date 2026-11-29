@@ -9,6 +9,9 @@ under this repo's licence. Column meanings are in sources/curated/SPEC.md.
 """
 import csv, json, pathlib, re, sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import vetting  # noqa: E402
+
 COLS = ["id", "field", "subfield", "title", "statement", "source_citation", "source_url",
         "open_evidence", "checker_kind", "formal_checker", "success_test", "why_no_lab",
         "difficulty", "agent_progress", "notes"]
@@ -22,6 +25,8 @@ def q(s):
 
 def main(root):
     root = pathlib.Path(root)
+    global VETTING
+    VETTING = vetting.load(root)
     rows, seen = [], set()
     for tsv in sorted((root / "sources" / "curated").glob("*.tsv")):
         with tsv.open(encoding="utf-8", newline="") as fh:
@@ -35,6 +40,14 @@ def main(root):
                 if e["checker_kind"] not in KINDS or e["field"] not in FIELDS:
                     sys.exit(f"{tsv.name}: {pid}: bad kind or field")
                 seen.add(pid)
+                urls = [u.strip() for u in e["source_url"].split(";") if u.strip()]
+                if not urls or not all(u.startswith(("https://", "http://")) for u in urls):
+                    sys.exit(f"{tsv.name}: {pid}: bad source_url")
+                proposal = e["checker_kind"] == "proposal"
+                lab_head = "What needs a lab, and what does not" if proposal else "Why no lab is needed"
+                lab_check = ("- [ ] The proposal has every section in `docs/beyond-lean.md` and the four-item rubric from three reviewers on different models; it stays `proposed`, never a result."
+                             if proposal else
+                             "- [ ] No lab, clinic, private data, paid compute or account in anyone's name is needed.")
                 d = root / "problems" / e["field"] / pid
                 d.mkdir(parents=True, exist_ok=True)
                 body = f"""---
@@ -48,8 +61,10 @@ status: unvetted
 review: pending
 difficulty: {e['difficulty']}
 agent_progress: {e['agent_progress']}
-source: {q(e['source_citation'])}
-source_url: {e['source_url']}
+source: curated
+citation: {q(e['source_citation'])}
+source_url: {urls[0]}
+source_urls: {q(" ; ".join(urls))}
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 
@@ -65,7 +80,7 @@ Compiled for this board from public sources. Not yet vetted: it may since have b
 
 {e['open_evidence']}
 
-Source: {e['source_citation']} ({e['source_url']})
+Source: {e['source_citation']} ({' ; '.join(urls)})
 
 ## Checker
 
@@ -75,7 +90,7 @@ Kind: `{e['checker_kind']}`. {e['formal_checker']}
 
 {e['success_test']}
 
-## Why no lab is needed
+## {lab_head}
 
 {e['why_no_lab']}
 
@@ -88,15 +103,15 @@ Kind: `{e['checker_kind']}`. {e['formal_checker']}
 - [ ] Still open: no published solution found (record the search and its date).
 - [ ] A formal checker is used if one exists for this kind; otherwise the file says why none applies.
 - [ ] The success test is checkable by a stranger and means what the problem says (three reviewers on different models).
-- [ ] No lab, clinic, private data, paid compute or account in anyone's name is needed.
+{lab_check}
 """
+                body = vetting.apply(body, pid, VETTING)
                 (d / "problem.md").write_text(body, encoding="utf-8")
                 rows.append({"id": pid, "path": (d / "problem.md").relative_to(root).as_posix(),
                              "field": e["field"], "subfield": e["subfield"], "title": e["title"],
                              "kind": e["checker_kind"], "checker": e["formal_checker"],
                              "status": "unvetted", "difficulty": e["difficulty"],
-                             "agent_progress": e["agent_progress"], "source": "curated",
-                             "license": "Apache-2.0"})
+                             "agent_progress": e["agent_progress"], "source": "curated"})
     print(f"imported {len(rows)} curated rows", file=sys.stderr)
     return rows
 

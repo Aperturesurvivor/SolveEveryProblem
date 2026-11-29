@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Benchmarking splice variant prediction algorithms using massively parallel splicing assays, Genome Biology (Dec 2023), 3,616 variants; SpliceVarDB (Sullivan et al., Am J Hum Genet 2024), >50,000 assayed variants across >8,000 genes"
+source: curated
+citation: "Benchmarking splice variant prediction algorithms using massively parallel splicing assays, Genome Biology (Dec 2023), 3,616 variants; SpliceVarDB (Sullivan et al., Am J Hum Genet 2024), >50,000 assayed variants across >8,000 genes"
 source_url: https://compbio.ccia.org.au/splicevardb
+source_urls: "https://compbio.ccia.org.au/splicevardb"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

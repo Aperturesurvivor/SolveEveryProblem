@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Wikipedia, Superpermutation"
+source: curated
+citation: "Wikipedia, Superpermutation"
 source_url: https://en.wikipedia.org/wiki/Superpermutation
+source_urls: "https://en.wikipedia.org/wiki/Superpermutation"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

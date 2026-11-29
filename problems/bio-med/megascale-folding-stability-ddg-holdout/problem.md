@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "Tsuboyama et al., Mega-scale experimental analysis of protein folding stability in biology and design, Nature 620 (10 Aug 2023), ~776,000 curated dG values over 331 natural and 148 designed domains plus >210,000 double mutants"
+source: curated
+citation: "Tsuboyama et al., Mega-scale experimental analysis of protein folding stability in biology and design, Nature 620 (10 Aug 2023), ~776,000 curated dG values over 331 natural and 148 designed domains plus >210,000 double mutants"
 source_url: https://www.nature.com/articles/s41586-023-06328-6.pdf
+source_urls: "https://www.nature.com/articles/s41586-023-06328-6.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

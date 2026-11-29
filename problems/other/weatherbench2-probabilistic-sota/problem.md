@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Rasp et al., WeatherBench 2 (arXiv:2308.15560); WeatherBench 2 site; U-Cast, arXiv:2604.09041v2 (ICML 2026), Table 1"
-source_url: https://sites.research.google/weatherbench ; https://arxiv.org/pdf/2604.09041
+source: curated
+citation: "Rasp et al., WeatherBench 2 (arXiv:2308.15560); WeatherBench 2 site; U-Cast, arXiv:2604.09041v2 (ICML 2026), Table 1"
+source_url: https://sites.research.google/weatherbench
+source_urls: "https://sites.research.google/weatherbench ; https://arxiv.org/pdf/2604.09041"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

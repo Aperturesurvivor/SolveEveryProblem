@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Consistent GMTKN55 and molecular-crystal accuracy using minimally empirical DFT with XDM(Z), arXiv:2602.04172 (2026), Table 4; Skala, arXiv:2506.14665 (v6, 21 Apr 2026)"
-source_url: https://arxiv.org/pdf/2602.04172 ; https://arxiv.org/abs/2506.14665
+source: curated
+citation: "Consistent GMTKN55 and molecular-crystal accuracy using minimally empirical DFT with XDM(Z), arXiv:2602.04172 (2026), Table 4; Skala, arXiv:2506.14665 (v6, 21 Apr 2026)"
+source_url: https://arxiv.org/pdf/2602.04172
+source_urls: "https://arxiv.org/pdf/2602.04172 ; https://arxiv.org/abs/2506.14665"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "arXiv:2504.00987 (2 Apr 2025), New improvements in solving large LABS instances, Table II; Packebusch and Mertens arXiv:1512.02475"
-source_url: https://arxiv.org/html/2504.00987v2 ; https://arxiv.org/abs/1512.02475
+source: curated
+citation: "arXiv:2504.00987 (2 Apr 2025), New improvements in solving large LABS instances, Table II; Packebusch and Mertens arXiv:1512.02475"
+source_url: https://arxiv.org/html/2504.00987v2
+source_urls: "https://arxiv.org/html/2504.00987v2 ; https://arxiv.org/abs/1512.02475"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

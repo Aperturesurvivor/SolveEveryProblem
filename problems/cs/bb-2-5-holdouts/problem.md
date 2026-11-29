@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Busy Beaver Challenge wiki, TMBR July 2026 newsletter"
+source: curated
+citation: "Busy Beaver Challenge wiki, TMBR July 2026 newsletter"
 source_url: https://wiki.bbchallenge.org/wiki/TMBR:_July_2026
+source_urls: "https://wiki.bbchallenge.org/wiki/TMBR:_July_2026"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

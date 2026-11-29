@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Sasse et al., Benchmarking of deep neural networks for predicting personal gene expression from DNA sequence highlights shortcomings, Nature Genetics 55:2060-2064 (2023); Fine-tuning sequence-to-expression models on personal genome and transcriptome data, bioRxiv 2024.09.23.614632"
+source: curated
+citation: "Sasse et al., Benchmarking of deep neural networks for predicting personal gene expression from DNA sequence highlights shortcomings, Nature Genetics 55:2060-2064 (2023); Fine-tuning sequence-to-expression models on personal genome and transcriptome data, bioRxiv 2024.09.23.614632"
 source_url: https://www.biorxiv.org/content/10.1101/2024.09.23.614632.full.pdf
+source_urls: "https://www.biorxiv.org/content/10.1101/2024.09.23.614632.full.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

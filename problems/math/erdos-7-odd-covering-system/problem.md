@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Erdős Problems #7; Hough-Nielsen 2019; Balister et al. 2022 (lcm must be divisible by 9 or 15)"
+source: curated
+citation: "Erdős Problems #7; Hough-Nielsen 2019; Balister et al. 2022 (lcm must be divisible by 9 or 15)"
 source_url: https://www.erdosproblems.com/7
+source_urls: "https://www.erdosproblems.com/7"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

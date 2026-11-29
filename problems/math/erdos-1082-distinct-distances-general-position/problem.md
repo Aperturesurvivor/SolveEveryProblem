@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Erdős Problems #1082; Szemerédi (n/3 version); part (ii) refuted (Harborth 8-point set, 42-point set in comments)"
+source: curated
+citation: "Erdős Problems #1082; Szemerédi (n/3 version); part (ii) refuted (Harborth 8-point set, 42-point set in comments)"
 source_url: https://www.erdosproblems.com/1082
+source_urls: "https://www.erdosproblems.com/1082"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Erdős Problems #107; Szekeres-Peters 2006 (ES(6)=17); Dumitru, arXiv:2512.24061 (Dec 2025, partial SAT)"
-source_url: https://www.erdosproblems.com/107 ; https://arxiv.org/abs/2512.24061v1
+source: curated
+citation: "Erdős Problems #107; Szekeres-Peters 2006 (ES(6)=17); Dumitru, arXiv:2512.24061 (Dec 2025, partial SAT)"
+source_url: https://www.erdosproblems.com/107
+source_urls: "https://www.erdosproblems.com/107 ; https://arxiv.org/abs/2512.24061v1"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

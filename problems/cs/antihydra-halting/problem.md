@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Busy Beaver Challenge wiki, Antihydra page"
+source: curated
+citation: "Busy Beaver Challenge wiki, Antihydra page"
 source_url: https://wiki.bbchallenge.org/wiki/Antihydra
+source_urls: "https://wiki.bbchallenge.org/wiki/Antihydra"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

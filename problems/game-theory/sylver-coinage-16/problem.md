@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Wikipedia, 'Sylver coinage' (16 is 'the first unsolved case'; Conway's 2017 $1000 prize); Sicherman, 'Guy's Twenty Questions in Sylver Coinage'"
+source: curated
+citation: "Wikipedia, 'Sylver coinage' (16 is 'the first unsolved case'; Conway's 2017 $1000 prize); Sicherman, 'Guy's Twenty Questions in Sylver Coinage'"
 source_url: https://en.wikipedia.org/wiki/Sylver_coinage
+source_urls: "https://en.wikipedia.org/wiki/Sylver_coinage"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

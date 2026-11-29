@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Federal Reserve Bank of Atlanta, GDPNow page and track record"
+source: curated
+citation: "Federal Reserve Bank of Atlanta, GDPNow page and track record"
 source_url: https://www.atlantafed.org/cqer/research/gdpnow
+source_urls: "https://www.atlantafed.org/cqer/research/gdpnow"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

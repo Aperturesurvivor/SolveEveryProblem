@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Hollender and Rubinstein, 'Envy-Free Cake-Cutting for Four Agents', arXiv 2311.02075 (v2 Aug 2025)"
+source: curated
+citation: "Hollender and Rubinstein, 'Envy-Free Cake-Cutting for Four Agents', arXiv 2311.02075 (v2 Aug 2025)"
 source_url: https://arxiv.org/abs/2311.02075v2
+source_urls: "https://arxiv.org/abs/2311.02075v2"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

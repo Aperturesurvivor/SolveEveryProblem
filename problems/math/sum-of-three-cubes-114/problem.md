@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: low
-source: "Wikipedia: Sums of three cubes; Epoch AI FrontierMath Open Problems 'Sum of Three Cubes' (unsolved, Jul 2026); Booker-Sutherland 2021"
-source_url: https://en.wikipedia.org/wiki/Sums_of_three_cubes ; https://epoch.ai/frontiermath/open-problems/sum-of-three-cubes
+source: curated
+citation: "Wikipedia: Sums of three cubes; Epoch AI FrontierMath Open Problems 'Sum of Three Cubes' (unsolved, Jul 2026); Booker-Sutherland 2021"
+source_url: https://en.wikipedia.org/wiki/Sums_of_three_cubes
+source_urls: "https://en.wikipedia.org/wiki/Sums_of_three_cubes ; https://epoch.ai/frontiermath/open-problems/sum-of-three-cubes"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

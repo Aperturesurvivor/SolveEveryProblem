@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Wikipedia: Snake-in-the-box (records table); formal-conjectures snake_dim_nine"
+source: curated
+citation: "Wikipedia: Snake-in-the-box (records table); formal-conjectures snake_dim_nine"
 source_url: https://en.wikipedia.org/wiki/Snake-in-the-box
+source_urls: "https://en.wikipedia.org/wiki/Snake-in-the-box"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

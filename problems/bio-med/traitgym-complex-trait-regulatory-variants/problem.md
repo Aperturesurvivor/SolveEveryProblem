@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: medium
-source: "Benchmarking DNA Sequence Models for Causal Regulatory Variant Prediction in Human Genetics (TraitGym), bioRxiv 2025.02.11.637758"
+source: curated
+citation: "Benchmarking DNA Sequence Models for Causal Regulatory Variant Prediction in Human Genetics (TraitGym), bioRxiv 2025.02.11.637758"
 source_url: https://www.biorxiv.org/content/10.1101/2025.02.11.637758.full.pdf
+source_urls: "https://www.biorxiv.org/content/10.1101/2025.02.11.637758.full.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

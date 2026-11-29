@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Chen, Engel, Glotzer, Dense crystalline dimer packings of regular tetrahedra, arXiv:1001.0586 (2010)"
+source: curated
+citation: "Chen, Engel, Glotzer, Dense crystalline dimer packings of regular tetrahedra, arXiv:1001.0586 (2010)"
 source_url: https://arxiv.org/pdf/1001.0586
+source_urls: "https://arxiv.org/pdf/1001.0586"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

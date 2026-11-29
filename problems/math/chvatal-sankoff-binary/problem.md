@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Optimization Constants in Mathematics #31a; L. Jack Oct 2026 (upper, unverified)"
+source: curated
+citation: "Optimization Constants in Mathematics #31a; L. Jack Oct 2026 (upper, unverified)"
 source_url: https://teorth.github.io/optimizationproblems
+source_urls: "https://teorth.github.io/optimizationproblems"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

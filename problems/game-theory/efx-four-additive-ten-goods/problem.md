@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Alkassar, Fouz, Mehlhorn, 'Complete EFX Allocations Exist for Four Additive Agents and Up to Nine Goods', arXiv 2608.08590 (Jul 2026)"
+source: curated
+citation: "Alkassar, Fouz, Mehlhorn, 'Complete EFX Allocations Exist for Four Additive Agents and Up to Nine Goods', arXiv 2608.08590 (Jul 2026)"
 source_url: https://arxiv.org/pdf/2608.08590
+source_urls: "https://arxiv.org/pdf/2608.08590"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Optimization Constants in Mathematics #49; Naslund-Sawin 2017 (upper); 2026 constructions (IRSI, Claude-assisted, Sylla, Koshta, Tilley)"
+source: curated
+citation: "Optimization Constants in Mathematics #49; Naslund-Sawin 2017 (upper); 2026 constructions (IRSI, Claude-assisted, Sylla, Koshta, Tilley)"
 source_url: https://teorth.github.io/optimizationproblems/constants/49a.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/49a.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

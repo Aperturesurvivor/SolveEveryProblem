@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "Optimization Constants in Mathematics #42; Biró 2000; 2026 upper bounds (Vatopoulos 4 Nov 2026, replayed)"
+source: curated
+citation: "Optimization Constants in Mathematics #42; Biró 2000; 2026 upper bounds (Vatopoulos 4 Nov 2026, replayed)"
 source_url: https://teorth.github.io/optimizationproblems/constants/42a.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/42a.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

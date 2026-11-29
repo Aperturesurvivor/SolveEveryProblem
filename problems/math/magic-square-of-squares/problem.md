@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Wikipedia: Magic square of squares; LaBar 1984; Guy, Unsolved Problems in Number Theory D15"
+source: curated
+citation: "Wikipedia: Magic square of squares; LaBar 1984; Guy, Unsolved Problems in Number Theory D15"
 source_url: https://en.wikipedia.org/wiki/Magic_square_of_squares
+source_urls: "https://en.wikipedia.org/wiki/Magic_square_of_squares"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

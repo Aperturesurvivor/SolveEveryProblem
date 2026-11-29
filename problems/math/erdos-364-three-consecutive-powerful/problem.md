@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Erdős Problems #364; Mollin-Walsh 1986; Chan 2025 and Sh25 (special cube-centred cases ruled out)"
+source: curated
+citation: "Erdős Problems #364; Mollin-Walsh 1986; Chan 2025 and Sh25 (special cube-centred cases ruled out)"
 source_url: https://www.erdosproblems.com/364
+source_urls: "https://www.erdosproblems.com/364"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

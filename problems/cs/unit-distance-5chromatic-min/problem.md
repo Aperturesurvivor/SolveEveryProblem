@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Wikipedia, Hadwiger-Nelson problem; survey of the OpenAI Oct 2026 release (arXiv 2610.17090)"
-source_url: https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem ; https://arxiv.org/pdf/2610.17090
+source: curated
+citation: "Wikipedia, Hadwiger-Nelson problem; survey of the OpenAI Oct 2026 release (arXiv 2610.17090)"
+source_url: https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem
+source_urls: "https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem ; https://arxiv.org/pdf/2610.17090"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

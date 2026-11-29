@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Uiterwijk, '11 x 11 Domineering is Solved: The first player wins', arXiv 1602.05404 (Feb 2016); Maastricht DKE Domineering results table"
+source: curated
+citation: "Uiterwijk, '11 x 11 Domineering is Solved: The first player wins', arXiv 1602.05404 (Feb 2016); Maastricht DKE Domineering results table"
 source_url: https://arxiv.org/abs/1602.05404v1
+source_urls: "https://arxiv.org/abs/1602.05404v1"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

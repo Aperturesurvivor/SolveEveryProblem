@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Chang, Dommes, Erramilli, Homrich, Kravchuk, Liu, Mitchell, Poland, Simmons-Duffin, Bootstrapping the 3d Ising stress tensor, arXiv:2411.15300v2 (10 Mar 2025)"
+source: curated
+citation: "Chang, Dommes, Erramilli, Homrich, Kravchuk, Liu, Mitchell, Poland, Simmons-Duffin, Bootstrapping the 3d Ising stress tensor, arXiv:2411.15300v2 (10 Mar 2025)"
 source_url: https://arxiv.org/html/2411.15300v2
+source_urls: "https://arxiv.org/html/2411.15300v2"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

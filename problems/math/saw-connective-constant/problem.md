@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Optimization Constants in Mathematics #38; Jensen 2004; Pönitz-Tittmann 2000"
+source: curated
+citation: "Optimization Constants in Mathematics #38; Jensen 2004; Pönitz-Tittmann 2000"
 source_url: https://teorth.github.io/optimizationproblems/constants/38a.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/38a.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

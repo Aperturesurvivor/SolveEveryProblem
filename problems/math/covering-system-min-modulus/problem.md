@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Optimization Constants in Mathematics #90; Owens 2014 (42); MacKenzie 2026 (44*, Lean, unrefereed); Balister et al. 2022 (< 616000)"
+source: curated
+citation: "Optimization Constants in Mathematics #90; Owens 2014 (42); MacKenzie 2026 (44*, Lean, unrefereed); Balister et al. 2022 (< 616000)"
 source_url: https://teorth.github.io/optimizationproblems/constants/90a.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/90a.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

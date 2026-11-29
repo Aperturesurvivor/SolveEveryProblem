@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Feige, Sapir, Tauber, 'A tight negative example for MMS fair allocations', arXiv 2104.04977 (2021); Heidari et al., 'Improved Maximin Share Guarantee for Additive Valuations', arXiv 2510.10423 (Oct 2025)"
+source: curated
+citation: "Feige, Sapir, Tauber, 'A tight negative example for MMS fair allocations', arXiv 2104.04977 (2021); Heidari et al., 'Improved Maximin Share Guarantee for Additive Valuations', arXiv 2510.10423 (Oct 2025)"
 source_url: https://arxiv.org/abs/2104.04977
+source_urls: "https://arxiv.org/abs/2104.04977"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

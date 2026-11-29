@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "EpiPred: a gene-specific machine learning model for classifying missense variants in STXBP1, bioRxiv 2025.08.09.669488 / JCI Insight (2025): 20 variants newly assayed (abundance, cycloheximide-chase stability, solubility, syntaxin-1 co-IP), 26 further variants collated from literature; PRESR (Biological Psychiatry 2024), 11 disease and 5 neutral variants"
+source: curated
+citation: "EpiPred: a gene-specific machine learning model for classifying missense variants in STXBP1, bioRxiv 2025.08.09.669488 / JCI Insight (2025): 20 variants newly assayed (abundance, cycloheximide-chase stability, solubility, syntaxin-1 co-IP), 26 further variants collated from literature; PRESR (Biological Psychiatry 2024), 11 disease and 5 neutral variants"
 source_url: https://www.biorxiv.org/content/10.1101/2025.08.09.669488.full.pdf
+source_urls: "https://www.biorxiv.org/content/10.1101/2025.08.09.669488.full.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

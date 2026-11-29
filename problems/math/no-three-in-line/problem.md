@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: medium
-source: "OEIS A000769 (comments citing Flammenkamp); Prellberg 2026 enumeration"
+source: curated
+citation: "OEIS A000769 (comments citing Flammenkamp); Prellberg 2026 enumeration"
 source_url: https://oeis.org/A000769
+source_urls: "https://oeis.org/A000769"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

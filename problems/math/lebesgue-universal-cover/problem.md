@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Optimization Constants in Mathematics #13b; Brass-Sharifi 2005; Gibbs 2018; 2026 unrefereed lower bounds"
+source: curated
+citation: "Optimization Constants in Mathematics #13b; Brass-Sharifi 2005; Gibbs 2018; 2026 unrefereed lower bounds"
 source_url: https://teorth.github.io/optimizationproblems/constants/13b.html
+source_urls: "https://teorth.github.io/optimizationproblems/constants/13b.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

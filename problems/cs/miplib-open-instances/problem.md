@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "MIPLIB 2017 site (ZIB); Local-MIP records page"
-source_url: https://miplib.zib.de ; https://local-mip.github.io/miplib-records
+source: curated
+citation: "MIPLIB 2017 site (ZIB); Local-MIP records page"
+source_url: https://miplib.zib.de
+source_urls: "https://miplib.zib.de ; https://local-mip.github.io/miplib-records"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

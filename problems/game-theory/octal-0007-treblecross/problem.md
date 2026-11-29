@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "Nowakowski, 'Unsolved problems in combinatorial games', Games of No Chance 4 (MSRI vol. 63, 2015), problem A2; Flammenkamp octal games status page"
+source: curated
+citation: "Nowakowski, 'Unsolved problems in combinatorial games', Games of No Chance 4 (MSRI vol. 63, 2015), problem A2; Flammenkamp octal games status page"
 source_url: http://wwwhomes.uni-bielefeld.de/achim/octal.html
+source_urls: "http://wwwhomes.uni-bielefeld.de/achim/octal.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "ProteinGym v1.3 repository (OATML-Markslab), README and benchmark files; DPLM-Evo (ICML 2026) baseline table reporting VenusREM 0.518 and ProSST 0.507"
+source: curated
+citation: "ProteinGym v1.3 repository (OATML-Markslab), README and benchmark files; DPLM-Evo (ICML 2026) baseline table reporting VenusREM 0.518 and ProSST 0.507"
 source_url: https://github.com/OATML-Markslab/ProteinGym
+source_urls: "https://github.com/OATML-Markslab/ProteinGym"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

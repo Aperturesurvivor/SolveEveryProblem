@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: medium
-source: "Wikipedia, Van der Waerden number (table of known values and bounds)"
+source: curated
+citation: "Wikipedia, Van der Waerden number (table of known values and bounds)"
 source_url: https://en.wikipedia.org/wiki/Van_der_Waerden_number
+source_urls: "https://en.wikipedia.org/wiki/Van_der_Waerden_number"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

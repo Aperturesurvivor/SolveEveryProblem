@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Ickstadt, Theobald, von Stengel, 'Equilibrium Numbers in Non-Square Bimatrix Games', arXiv 2609.24878 (Sep 2026)"
+source: curated
+citation: "Ickstadt, Theobald, von Stengel, 'Equilibrium Numbers in Non-Square Bimatrix Games', arXiv 2609.24878 (Sep 2026)"
 source_url: https://arxiv.org/pdf/2609.24878
+source_urls: "https://arxiv.org/pdf/2609.24878"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Wales, Mackay, Altshuler, Phys. Rev. B 79, 224115 (2009), Cambridge Cluster Database Thomson table N=400-4352; arXiv:2610.08122 (2026), efficient searches for N in the thousands; EinsteinArena paper arXiv:2606.10402 (2026), Thomson N=282 as an active problem"
-source_url: http://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson2/table.html ; https://arxiv.org/pdf/2610.08122 ; https://arxiv.org/pdf/2606.10402 ; http://www-wales.ch.cam.ac.uk/CCD.html
+source: curated
+citation: "Wales, Mackay, Altshuler, Phys. Rev. B 79, 224115 (2009), Cambridge Cluster Database Thomson table N=400-4352; arXiv:2610.08122 (2026), efficient searches for N in the thousands; EinsteinArena paper arXiv:2606.10402 (2026), Thomson N=282 as an active problem"
+source_url: http://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson2/table.html
+source_urls: "http://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson2/table.html ; https://arxiv.org/pdf/2610.08122 ; https://arxiv.org/pdf/2606.10402 ; http://www-wales.ch.cam.ac.uk/CCD.html"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

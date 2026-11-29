@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "Radziszowski DS1 rev. 18; Nagda-Raghavan-Thakurta, arXiv:2603.09172 v5 (Apr 2026, nine new bounds via AlphaEvolve)"
-source_url: https://cs.rit.edu/~spr/ElJC/ejcram18.pdf ; https://arxiv.org/abs/2603.09172
+source: curated
+citation: "Radziszowski DS1 rev. 18; Nagda-Raghavan-Thakurta, arXiv:2603.09172 v5 (Apr 2026, nine new bounds via AlphaEvolve)"
+source_url: https://cs.rit.edu/~spr/ElJC/ejcram18.pdf
+source_urls: "https://cs.rit.edu/~spr/ElJC/ejcram18.pdf ; https://arxiv.org/abs/2603.09172"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

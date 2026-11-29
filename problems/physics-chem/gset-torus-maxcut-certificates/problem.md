@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 2
 agent_progress: high
-source: "arXiv:2606.28478 (30 Jun 2026), Max-cut algorithms and upper bounds for planar and toroidal graphs, Table 1; arXiv:2610.40515 (2026), RGCX on G-set tori"
-source_url: https://arxiv.org/pdf/2606.28478 ; https://arxiv.org/pdf/2610.40515
+source: curated
+citation: "arXiv:2606.28478 (30 Jun 2026), Max-cut algorithms and upper bounds for planar and toroidal graphs, Table 1; arXiv:2610.40515 (2026), RGCX on G-set tori"
+source_url: https://arxiv.org/pdf/2606.28478
+source_urls: "https://arxiv.org/pdf/2606.28478 ; https://arxiv.org/pdf/2610.40515"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

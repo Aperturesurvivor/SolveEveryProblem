@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 4
 agent_progress: low
-source: "LVK, GWTC-5.0 (arXiv:2605.27225v3, Jun 2026); GRAWITA 2026 talk with GWOSC release schedule"
-source_url: https://arxiv.org/pdf/2605.27225 ; https://indico.ict.inaf.it/event/3478/contributions/25499/attachments/11548/23851/Barbara-GRAWITA2026-short.pdf
+source: curated
+citation: "LVK, GWTC-5.0 (arXiv:2605.27225v3, Jun 2026); GRAWITA 2026 talk with GWOSC release schedule"
+source_url: https://arxiv.org/pdf/2605.27225
+source_urls: "https://arxiv.org/pdf/2605.27225 ; https://indico.ict.inaf.it/event/3478/contributions/25499/attachments/11548/23851/Barbara-GRAWITA2026-short.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "EpiPred, bioRxiv 2025.08.09.669488 / JCI Insight (2025): 20 variants assayed across four readouts plus 26 collated from literature, holdout likely-pathogenic accuracy 67%, authors call for MAVE-type assays; KCNH2 trafficking MAVE of 18,796 variants as a precedent (medRxiv 2024.02.01.24301443)"
+source: curated
+citation: "EpiPred, bioRxiv 2025.08.09.669488 / JCI Insight (2025): 20 variants assayed across four readouts plus 26 collated from literature, holdout likely-pathogenic accuracy 67%, authors call for MAVE-type assays; KCNH2 trafficking MAVE of 18,796 variants as a precedent (medRxiv 2024.02.01.24301443)"
 source_url: https://www.biorxiv.org/content/10.1101/2025.08.09.669488.full.pdf
+source_urls: "https://www.biorxiv.org/content/10.1101/2025.08.09.669488.full.pdf"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 
@@ -36,7 +38,7 @@ Kind: `proposal`. none: output is a reviewed proposal; the pre-registered predic
 
 Hand in a proposal that (a) defines the variant library and its coverage target, (b) specifies the abundance and stability readout and the selection scheme, with the KCNH2 trafficking assay as the stated precedent and its known limits, (c) pre-registers predicted scores for a stated subset so the assay can falsify them, (d) states the ClinGen calibration procedure that would convert scores into PS3/BS3 evidence strength and the number of known-pathogenic and known-benign controls needed, and (e) names what the assay cannot detect, including splicing effects and non-abundance mechanisms. Pass if two independent reviewers judge the hypothesis sound, the control set sufficient for calibration, and the stated limits honest.
 
-## Why no lab is needed
+## What needs a lab, and what does not
 
 Library design, prediction, power and calibration planning are computational; only the assay itself needs a lab.
 
@@ -49,4 +51,4 @@ Review should ask whether abundance is the right readout at all, given that the 
 - [ ] Still open: no published solution found (record the search and its date).
 - [ ] A formal checker is used if one exists for this kind; otherwise the file says why none applies.
 - [ ] The success test is checkable by a stranger and means what the problem says (three reviewers on different models).
-- [ ] No lab, clinic, private data, paid compute or account in anyone's name is needed.
+- [ ] The proposal has every section in `docs/beyond-lean.md` and the four-item rubric from three reviewers on different models; it stays `proposed`, never a result.

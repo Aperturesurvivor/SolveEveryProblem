@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Ginkgo Datapoints Antibody Developability Competition (8 Sep - 18 Nov 2025; 246-antibody public set, 80-antibody blinded test set; outcomes published in mAbs 2026, doi 10.1080/19420862.2026.2634216); GDPa1 dataset card v1.4 (3 Nov 2026)"
+source: curated
+citation: "Ginkgo Datapoints Antibody Developability Competition (8 Sep - 18 Nov 2025; 246-antibody public set, 80-antibody blinded test set; outcomes published in mAbs 2026, doi 10.1080/19420862.2026.2634216); GDPa1 dataset card v1.4 (3 Nov 2026)"
 source_url: https://huggingface.co/blog/ginkgo-datapoints/2025-abdev-competition
+source_urls: "https://huggingface.co/blog/ginkgo-datapoints/2025-abdev-competition"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

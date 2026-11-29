@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: medium
-source: "Jensen, A new transfer-matrix algorithm for exact enumerations: self-avoiding walks on the square lattice, arXiv:1309.6709 (2013); OEIS A001411 b-file"
-source_url: https://arxiv.org/abs/1309.6709 ; https://oeis.org/A001411/b001411.txt ; https://personal.math.ubc.ca/~slade/lacecounts/
+source: curated
+citation: "Jensen, A new transfer-matrix algorithm for exact enumerations: self-avoiding walks on the square lattice, arXiv:1309.6709 (2013); OEIS A001411 b-file"
+source_url: https://arxiv.org/abs/1309.6709
+source_urls: "https://arxiv.org/abs/1309.6709 ; https://oeis.org/A001411/b001411.txt ; https://personal.math.ubc.ca/~slade/lacecounts/"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 3
 agent_progress: high
-source: "Open Problems in Single-Cell Analysis, Benchmarks index (14 tasks; Perturbation Prediction listed with 6 methods, 1 release); published in Nature Biotechnology 2025"
+source: curated
+citation: "Open Problems in Single-Cell Analysis, Benchmarks index (14 tasks; Perturbation Prediction listed with 6 methods, 1 release); published in Nature Biotechnology 2025"
 source_url: https://openproblems.bio/benchmarks
+source_urls: "https://openproblems.bio/benchmarks"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 

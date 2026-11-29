@@ -9,8 +9,10 @@ status: unvetted
 review: pending
 difficulty: 5
 agent_progress: low
-source: "Wikipedia, 'm,n,k-game' ('It is not known if the second player can force a draw when k is 6 or 7 on an infinite board'); Győrffy, London, Makay, Acta Cybernetica 23(2), 2017 on pairing strategies"
+source: curated
+citation: "Wikipedia, 'm,n,k-game' ('It is not known if the second player can force a draw when k is 6 or 7 on an infinite board'); Győrffy, London, Makay, Acta Cybernetica 23(2), 2017 on pairing strategies"
 source_url: https://en.wikipedia.org/wiki/M,n,k-game
+source_urls: "https://en.wikipedia.org/wiki/M,n,k-game"
 license: Apache-2.0 (text written for this repo; the cited source keeps its own terms)
 ---
 
