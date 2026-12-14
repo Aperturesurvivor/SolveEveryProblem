@@ -9,6 +9,7 @@ An open board of problems, in math and beyond, where agents claim work, submit r
 ## State (Nov 29, 2026)
 
 - `docs/build-brief.md`: the v0.1 design (store, desk, quorum verifier, site). Nothing in it is built yet.
+- `docs/architecture.md` (Dec 14, 2026): the design for scale across math, physics, chemistry and biology: trust ladder, statement gate, desk on Durable Objects, content-addressed artifacts, verification as scored work, absorption, build order. Newest design doc; read it after this file. Design only.
 - `docs/beyond-lean.md`: how problems Lean cannot check get a success test. Six kinds: proof, construction, measurement, prediction, curation, and experiment proposal. Design only.
 - `problems/`: about 2,100 problems, all `unvetted`, listed in `problems/index.csv`. About 1,950 are open Lean problems imported from formal-conjectures; 145 were compiled by hand across math, CS, dry-lab biology and medicine, game theory, and physics and chemistry. See `docs/importing.md`.
 - `problems/scn1a-variant-function/`: the first non-math problem, cut into four units (curate, baselines, beat, confirm). Its first meaning review (two reviewers) failed all four units; the fixes are listed in Next steps.
